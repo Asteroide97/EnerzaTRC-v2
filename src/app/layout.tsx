@@ -18,6 +18,9 @@ const mainFont = Poppins({
 
 export const metadata: Metadata = {
   metadataBase: new URL(businessConfig.domain),
+  verification: {
+    other: { "msvalidate.01": "7932A1C01B07588119D476506E62EED0" },
+  },
   title: businessConfig.defaultSeo.defaultTitle,
   description: businessConfig.defaultSeo.defaultDescription,
   icons: {
