@@ -75,18 +75,14 @@ const routeFrequencyMap: Record<
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-
   return [
     ...staticRoutes.map((route) => ({
       url: `${businessConfig.domain}${route}`,
-      lastModified: now,
       changeFrequency: routeFrequencyMap[route],
       priority: routePriorityMap[route],
     })),
     ...projects.map((project) => ({
       url: project.seo?.canonical ?? `${businessConfig.domain}/proyectos/${project.slug}`,
-      lastModified: now,
       changeFrequency:
         project.id === "monterrey-proyecto-reciente" ? ("weekly" as const) : ("monthly" as const),
       priority: project.id === "monterrey-proyecto-reciente" ? 0.86 : 0.72,

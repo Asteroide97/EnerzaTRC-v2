@@ -16,6 +16,8 @@ export function getLocalBusinessJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@id": new URL("/#enerza", url).href,
+    logo: new URL("/images/brand/enerza-logo-oficial-transparente.png", url).href,
     name: businessConfig.businessName,
     url,
     description:
@@ -27,7 +29,10 @@ export function getLocalBusinessJsonLd() {
       "@type": "Place",
       name: area,
     })),
-    serviceType: [...serviceTypes],
+    makesOffer: serviceTypes.map((name) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name },
+    })),
     sameAs: Object.values(businessConfig.socialLinks).filter(Boolean),
   };
 }

@@ -1,4 +1,4 @@
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://enerzatrc.com.mx";
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.enerzatrc.com.mx").replace(/\/+$/, "");
 
 export const businessConfig = {
   businessName: "Enerza TRC",

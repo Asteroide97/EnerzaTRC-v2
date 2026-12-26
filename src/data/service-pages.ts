@@ -65,21 +65,21 @@ export const servicePages: Record<string, ServicePageContent> = {
   },
   comerciales: {
     path: "/paneles-solares-comerciales",
-    title: "Paneles solares comerciales",
+    title: "Paneles solares para comercios y oficinas",
     eyebrow: "Negocios y operación",
-    heroTitle: "Energía solar para negocios, locales y oficinas",
+    heroTitle: "¿Cómo se calcula el ahorro de un negocio?",
     heroDescription:
-      "Proyectos pensados para horarios extendidos, control de costos y mínima interrupción operativa durante la instalación.",
-    metaTitle: "Paneles solares comerciales",
+      "Enerza TRC diseña e instala sistemas solares para locales, oficinas y bodegas en Torreón, La Laguna y Monterrey. Planeamos los trabajos según tus horarios de operación.",
+    metaTitle: "Paneles solares para comercios y negocios",
     metaDescription:
-      "Instalación de paneles solares para negocios, oficinas y locales con análisis de consumo, propuesta técnica y acompañamiento CFE.",
+      "Cotiza paneles solares para comercios en Torreón, La Laguna y Monterrey. Revisamos tu recibo de CFE y tus horarios para diseñar el sistema de tu negocio.",
     keywords: [
       "paneles solares para negocio",
       "paneles solares comerciales",
       "sistemas solares para locales",
     ],
     intro:
-      "En un negocio, la ingeniería debe alinearse con la operación. Enerza TRC diseña propuestas que consideran demanda, continuidad y tiempos de intervención.",
+      "Revisamos cuánta electricidad consume tu negocio y en qué horarios. Después comparamos ese consumo con la generación solar estimada y tu tarifa de CFE. Dos locales que pagan lo mismo pueden necesitar sistemas distintos si uno opera principalmente de día y el otro de noche.",
     highlights: [
       "Planeación de instalación por ventanas operativas",
       "Diagnóstico de consumo y horarios de carga",
@@ -99,6 +99,11 @@ export const servicePages: Record<string, ServicePageContent> = {
       "Instalación y seguimiento",
     ],
     faq: [
+      {
+        question: "¿Qué datos necesito para cotizar paneles solares para mi negocio?",
+        answer:
+          "Comparte tu recibo de CFE, la ciudad y los horarios de apertura. Indica si hay equipos que siguen funcionando después del cierre, como refrigeradores, y si planeas ampliar el local. Estos datos ayudan a estimar la demanda y a preparar la revisión del inmueble.",
+      },
       homeFaqs[5],
       homeFaqs[6],
       {
@@ -110,21 +115,21 @@ export const servicePages: Record<string, ServicePageContent> = {
   },
   industriales: {
     path: "/paneles-solares-industriales",
-    title: "Paneles solares industriales",
+    title: "Paneles solares industriales para naves y plantas",
     eyebrow: "Naves, plantas y alto consumo",
-    heroTitle: "Ingeniería solar para operaciones con consumo energético alto",
+    heroTitle: "¿Cuántos paneles necesita una nave industrial?",
     heroDescription:
-      "Revisamos perfiles de carga, escalabilidad y restricciones del sitio para plantear una solución solar con criterio técnico y operativo.",
-    metaTitle: "Paneles solares industriales",
+      "Enerza TRC diseña e instala sistemas fotovoltaicos para naves y plantas en Torreón, La Laguna y Monterrey. Evaluamos los turnos de producción, el consumo eléctrico y la cubierta disponible.",
+    metaTitle: "Paneles solares industriales para naves y plantas",
     metaDescription:
-      "Soluciones solares industriales para plantas, naves y operaciones con alto consumo energético en La Laguna, Monterrey y otras zonas del norte de México.",
+      "Cotiza paneles solares industriales en Torreón, La Laguna y Monterrey. Evaluamos el consumo de tu planta, los turnos y el espacio disponible en la nave.",
     keywords: [
       "paneles solares industriales",
       "sistemas solares industriales",
       "energia solar para industria",
     ],
     intro:
-      "Los proyectos industriales exigen más que una instalación estándar. Se requiere lectura de carga, coordinación en sitio y claridad sobre la viabilidad real del sistema.",
+      "La cantidad depende del consumo en kilovatios hora (kWh), los horarios de producción, la generación estimada por panel y el espacio útil de la cubierta. Para dimensionar el sistema, contrastamos el historial de consumo con las condiciones de la nave y el crecimiento previsto de la planta.",
     highlights: [
       "Análisis técnico previo a la propuesta",
       "Lectura de cargas y crecimiento esperado",
@@ -144,6 +149,11 @@ export const servicePages: Record<string, ServicePageContent> = {
       "Instalación, pruebas y seguimiento",
     ],
     faq: [
+      {
+        question: "¿Qué influye en el costo de instalar paneles solares industriales?",
+        answer:
+          "El costo depende de la potencia que necesita la planta, la estructura de montaje y las adecuaciones eléctricas del sitio. Para preparar una propuesta, comparte tu recibo de CFE, la ubicación de la nave y los turnos de trabajo. La revisión técnica permite precisar el alcance.",
+      },
       homeFaqs[6],
       {
         question: "¿Trabajan proyectos fuera de La Laguna?",

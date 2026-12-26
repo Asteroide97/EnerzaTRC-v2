@@ -9,17 +9,17 @@ import { featuredProjects } from "@/data/projects";
 import { getWhatsAppHref } from "@/lib/contact";
 
 export const metadata = createMetadata({
-  title: "Ahorra en tu recibo de luz con paneles solares instalados por expertos",
+  title: "Paneles solares en Torreón y Monterrey",
   description:
-    "Instalacion profesional, tramite CFE, panel de control y cobertura en Torreon, La Laguna, Monterrey y el norte de Mexico.",
+    "Cotiza paneles solares para tu casa, negocio o industria en Torreón, La Laguna y Monterrey. Enerza TRC ofrece instalación, mantenimiento y trámite ante CFE.",
   path: "/",
   keywords: [
-    "paneles solares Torreon",
+    "paneles solares Torreón",
     "paneles solares La Laguna",
     "paneles solares Monterrey",
-    "instalacion de paneles solares Torreon",
-    "instalacion de paneles solares Monterrey",
-    "tramite CFE paneles solares",
+    "instalación de paneles solares Torreón",
+    "instalación de paneles solares Monterrey",
+    "trámite CFE paneles solares",
     "panel de control solar",
   ],
 });
@@ -34,7 +34,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Beneficios"
             title="Tres razones para revisar tu proyecto solar"
-            description="Ahorro, instalacion profesional y acompanamiento claro desde la cotizacion."
+            description="Ahorro, instalación profesional y acompañamiento claro desde la cotización."
           />
           <div className="grid gap-5 md:grid-cols-3">
             {benefitsPreviewItems.map((benefit, index) => (
@@ -70,13 +70,13 @@ export default function HomePage() {
         </section>
 
         <section className="rounded-[32px] bg-secondary p-8 text-secondary-foreground lg:p-10">
-          <p className="field-label text-primary">Cotizacion</p>
+          <p className="field-label text-primary">Cotización</p>
           <h2 className="mt-4 max-w-3xl font-heading text-3xl font-semibold tracking-tight text-white">
             Comparte tu recibo CFE, tu ciudad y el servicio que necesitas.
           </h2>
           <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-300">
-            Revisamos tu solicitud para orientarte sobre instalacion,
-            mantenimiento o tramite CFE segun el consumo real del proyecto.
+            Revisamos tu solicitud para orientarte sobre instalación,
+            mantenimiento o trámite CFE según el consumo real del proyecto.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <CTAButton href="/cotizar" showArrow>

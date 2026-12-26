@@ -53,6 +53,16 @@ export function Footer() {
               </li>
             ))}
             <li>
+              <Link href="/preguntas-frecuentes" className="transition hover:text-white">
+                Preguntas frecuentes
+              </Link>
+            </li>
+            <li>
+              <Link href="/zonas-de-atencion" className="transition hover:text-white">
+                Zonas de atención
+              </Link>
+            </li>
+            <li>
               <Link href="/cotizar" className="transition hover:text-white">
                 Cotizar
               </Link>
@@ -89,7 +99,14 @@ export function Footer() {
           <div className="space-y-5">
             <p className="field-label text-primary">Zonas activas</p>
             <p className="text-sm leading-7 text-slate-400">
-              Torreón, Gómez Palacio, La Laguna, Monterrey y Nuevo León.
+              <Link href="/paneles-solares-torreon" className="transition hover:text-white">
+                Torreón
+              </Link>
+              {", Gómez Palacio, La Laguna, "}
+              <Link href="/paneles-solares-monterrey" className="transition hover:text-white">
+                Monterrey
+              </Link>
+              {" y Nuevo León."}
             </p>
           </div>
         </div>
