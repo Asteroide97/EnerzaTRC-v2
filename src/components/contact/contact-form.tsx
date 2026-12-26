@@ -18,7 +18,7 @@ import { buildQuoteWhatsAppMessage, getWhatsAppHref } from "@/lib/contact";
 
 declare global {
   interface Window {
-    dataLayer?: Array<Record<string, unknown>>;
+    dataLayer?: unknown[];
     gtag?: (...args: unknown[]) => void;
   }
 }
@@ -118,11 +118,6 @@ export function ContactForm({
       window.gtag?.("event", "generate_lead", {
         event_category: "contact",
         event_label: values.service,
-      });
-      window.dataLayer?.push({
-        event: "generate_lead",
-        form_name: "contacto_enerza",
-        service: values.service,
       });
 
       setSubmitState("success");
