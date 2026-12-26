@@ -13,3 +13,4 @@ coverage
 dist
 
 .local-next-start.log
+.indexnow-state.json

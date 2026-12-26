@@ -1,0 +1,50 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  statuses: read
+
+concurrency:
+  group: indexnow-production
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Wait for production on Vercel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in {1..40}; do
+            current=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+            if [ "$current" != "$GITHUB_SHA" ]; then
+              echo "A newer revision is deploying."
+              exit 0
+            fi
+            status=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/status" --jq '.statuses[] | select(.context == "Vercel") | .state')
+            case "$status" in
+              success) echo "ready=true" >> "$GITHUB_ENV"; exit 0 ;;
+              failure|error) exit 1 ;;
+            esac
+            sleep 15
+          done
+          exit 1
+      - uses: actions/cache@v4
+        if: env.ready == 'true'
+        with:
+          path: .indexnow-state.json
+          key: enerza-indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: enerza-indexnow-v1-
+      - name: Submit only changed production URLs
+        if: env.ready == 'true'
+        run: node scripts/indexnow.mjs --submit
