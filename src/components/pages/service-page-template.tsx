@@ -5,7 +5,8 @@ import { SectionHeading } from "@/components/common/section-heading";
 import { SEOJsonLd } from "@/components/common/seo-json-ld";
 import { PageHero } from "@/components/pages/page-hero";
 import { FAQAccordion } from "@/components/sections/faq-accordion";
-import { getFaqJsonLd } from "@/lib/json-ld";
+import { businessConfig } from "@/config/business";
+import { getBreadcrumbJsonLd, getFaqJsonLd } from "@/lib/json-ld";
 import { verifiedCurrentSiteContent } from "@/data/site-content";
 import type { ServicePageContent } from "@/data/service-pages";
 
@@ -13,18 +14,48 @@ type ServicePageTemplateProps = {
   content: ServicePageContent;
 };
 
-const installationQualityPaths = new Set([
-  "/paneles-solares-residenciales",
-  "/paneles-solares-comerciales",
-  "/paneles-solares-industriales",
+const installationTypes = new Map([
+  ["/paneles-solares-residenciales", "Diseño e instalación de paneles solares residenciales"],
+  ["/paneles-solares-comerciales", "Diseño e instalación de paneles solares comerciales"],
+  ["/paneles-solares-industriales", "Diseño e instalación de paneles solares industriales"],
 ]);
 
+function InstallationSchema({ content, serviceType }: ServicePageTemplateProps & { serviceType: string }) {
+  const url = new URL(content.path, businessConfig.domain).href;
+  const service = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": url + "#servicio",
+    url,
+    name: content.title,
+    serviceType,
+    description: content.heroDescription,
+    provider: { "@id": new URL("/#enerza", businessConfig.domain).href },
+    areaServed: ["Torreón, Coahuila", "Monterrey, Nuevo León"].map((name) => ({
+      "@type": "City",
+      name,
+    })),
+  };
+  const breadcrumbs = getBreadcrumbJsonLd([
+    { name: "Inicio", item: businessConfig.domain + "/" },
+    { name: content.title, item: url },
+  ]);
+
+  return (
+    <>
+      <SEOJsonLd data={service} />
+      <SEOJsonLd data={breadcrumbs} />
+    </>
+  );
+}
+
 export function ServicePageTemplate({ content }: ServicePageTemplateProps) {
-  const showInstallationQuality = installationQualityPaths.has(content.path);
+  const serviceType = installationTypes.get(content.path);
   const showCfeSupport = content.path === "/tramites-cfe-paneles-solares";
 
   return (
     <>
+      {serviceType && <InstallationSchema content={content} serviceType={serviceType} />}
       <SEOJsonLd data={getFaqJsonLd(content.faq)} />
       <PageHero
         eyebrow={content.eyebrow}
@@ -73,7 +104,7 @@ export function ServicePageTemplate({ content }: ServicePageTemplateProps) {
           </div>
         </section>
 
-        {showInstallationQuality ? (
+        {serviceType ? (
           <section className="space-y-8">
             <SectionHeading
               eyebrow="Instalacion profesional"

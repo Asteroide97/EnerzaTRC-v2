@@ -35,15 +35,27 @@ export function CityLandingTemplate({
 }: CityLandingTemplateProps) {
   const isMonterreyPage = title.toLowerCase().includes("monterrey");
 
-  const industrialService = isMonterreyPage
-    ? {
-        title: "Paneles solares industriales en Monterrey",
-        description: "Evaluamos el consumo por turno y la superficie de la nave en Monterrey, Apodaca y Guadalupe.",
-      }
-    : {
-        title: "Paneles solares industriales en Torreón",
-        description: "Revisamos el consumo de maquinaria y climatización en naves de Torreón y La Laguna.",
-      };
+  const city = isMonterreyPage ? "Monterrey" : "Torreón";
+  const localServices: Record<string, { title: string; description: string }> = {
+    "/paneles-solares-residenciales": {
+      title: `Paneles solares residenciales en ${city}`,
+      description: isMonterreyPage
+        ? "Revisamos las sombras y el espacio de tu azotea para calcular cuántos paneles necesita tu casa."
+        : "Comparamos tus recibos de CFE de verano e invierno para dimensionar el sistema de tu casa.",
+    },
+    "/paneles-solares-comerciales": {
+      title: `Paneles solares comerciales en ${city}`,
+      description: isMonterreyPage
+        ? "Estimamos la generación que coincide con los horarios de tu oficina, local o bodega."
+        : "Evaluamos los horarios de tu negocio y el consumo de refrigeración y climatización en La Laguna.",
+    },
+    "/paneles-solares-industriales": {
+      title: `Paneles solares industriales en ${city}`,
+      description: isMonterreyPage
+        ? "Evaluamos el consumo por turno y la superficie de la nave en Monterrey, Apodaca y Guadalupe."
+        : "Revisamos el consumo de maquinaria y climatización en naves de Torreón y La Laguna.",
+    },
+  };
 
   return (
     <>
@@ -117,7 +129,7 @@ export function CityLandingTemplate({
               <ServiceCard
                 key={service.href}
                 {...service}
-                {...(service.href === "/paneles-solares-industriales" ? industrialService : {})}
+                {...localServices[service.href]}
               />
             ))}
           </div>

@@ -28,96 +28,153 @@ export const generalServicesPage = {
 export const servicePages: Record<string, ServicePageContent> = {
   residenciales: {
     path: "/paneles-solares-residenciales",
-    title: "Paneles solares residenciales",
-    eyebrow: "Hogares y casas",
-    heroTitle: "Sistemas solares diseñados para el consumo real de tu hogar",
+    title: "Paneles solares residenciales en Torreón y Monterrey",
+    eyebrow: "Energía solar para casa",
+    heroTitle: "¿Cuántos paneles solares necesita mi casa?",
     heroDescription:
-      "Evaluamos tu recibo CFE, hábitos de uso y condiciones del sitio para plantear una instalación residencial segura y clara.",
-    metaTitle: "Paneles solares para casa | Instalación residencial",
+      "Enerza TRC diseña e instala paneles solares para casas en Torreón, La Laguna y Monterrey. Revisamos tu recibo de CFE y el espacio de la azotea para preparar una cotización.",
+    metaTitle: "Paneles solares residenciales en Torreón y Monterrey",
     metaDescription:
-      "Cotiza paneles solares para casa en Torreón, La Laguna o Monterrey. Revisamos tu recibo de CFE y el espacio del techo para calcular cuántos paneles necesitas.",
+      "Cotiza paneles solares para casa en Torreón y Monterrey. Enerza TRC revisa tu consumo de CFE, las sombras y el espacio del techo para calcular cuántos necesitas.",
     keywords: [
-      "paneles solares residenciales",
+      "paneles solares residenciales en Torreón",
+      "paneles solares residenciales en Monterrey",
       "paneles solares para casa",
-      "paneles solares para hogares",
     ],
     intro:
-      "El objetivo no es llenar el techo de paneles, sino construir un sistema coherente con tu consumo, tu presupuesto y la operación real del inmueble.",
+      "La cantidad se estima dividiendo los kWh que quieres cubrir entre la generación prevista de un panel en el mismo periodo. Después revisamos la orientación, las sombras y el espacio útil del techo para saber cuántos módulos se pueden instalar.",
     highlights: [
-      "Revisión de recibo CFE y patrón de consumo",
-      "Dimensionamiento responsable",
-      "Instalación con enfoque en seguridad",
-      "Acompañamiento en trámites y puesta en marcha",
+      {
+        title: "Paneles solares para casa en Torreón",
+        description:
+          "Si usas aire acondicionado en verano, comparamos esos meses con los de menor consumo para estimar cuánta energía necesita tu hogar durante el año.",
+        href: "/paneles-solares-torreon",
+      },
+      {
+        title: "Instalación residencial en Monterrey",
+        description:
+          "Revisamos el espacio que dejan los tinacos, las sombras de edificios vecinos y las zonas de paso en tu azotea.",
+        href: "/paneles-solares-monterrey",
+      },
+      {
+        title: "Una instalación de 6 paneles en Ampliación Senderos",
+        description:
+          "Conoce este proyecto residencial en Coahuila. Para comparar con tu casa, considera el consumo de tu familia y el espacio disponible.",
+        href: "/proyectos/ampliacion-senderos-paneles-solares",
+      },
+      {
+        title: "Una instalación de 18 paneles en Real del Nogalar",
+        description:
+          "Consulta otro ejemplo de instalación residencial en Coahuila. La cantidad de paneles por sí sola no indica cuánto bajará tu recibo.",
+        href: "/proyectos/real-del-nogalar-paneles-solares",
+      },
     ],
     scope: [
-      "Viviendas unifamiliares",
-      "Casas con alto consumo de climatización",
-      "Residencias en desarrollo o ampliación de obra",
-      "Clientes que buscan reducir dependencia de la red",
+      "Casas con azotea o techo inclinado",
+      "Viviendas con alto consumo de aire acondicionado",
+      "Hogares que incorporarán nuevos equipos eléctricos",
+      "Casas en construcción o ampliación",
     ],
     process: [
-      "Levantamiento de datos de consumo",
-      "Evaluación del techo o área disponible",
-      "Propuesta técnica y económica",
-      "Instalación y revisión final",
+      "Revisión del historial de consumo en kWh",
+      "Evaluación del techo, la orientación y las sombras",
+      "Propuesta de instalación y generación estimada",
+      "Instalación, revisión y apoyo con la interconexión ante CFE",
     ],
     faq: [
-      homeFaqs[4],
-      homeFaqs[5],
       {
-        question: "¿Cuántos paneles solares necesita mi casa?",
+        question: "¿Qué necesito para cotizar paneles solares en mi casa en Torreón?",
         answer:
-          "Depende de los kWh que consumes, la generación estimada por panel y el área del techo que recibe sol. Para calcularlo, revisamos tu historial de consumo de CFE y las sombras del inmueble.",
+          "Comparte tu colonia y un recibo de CFE que muestre el historial de consumo. Si acabas de instalar un minisplit, indica cuántas horas lo usas y en qué meses para tomarlo en cuenta en la propuesta.",
+      },
+      {
+        question: "¿Puedo instalar paneles si mi techo en Monterrey tiene sombra?",
+        answer:
+          "Depende de la superficie que recibe sol y del horario de las sombras. Una foto de la azotea ayuda a identificar obstáculos. La revisión del sitio permite evaluar la distribución de los paneles y estimar la generación.",
+      },
+      {
+        question: "¿De qué depende el precio de los paneles solares para casa?",
+        answer:
+          "El precio depende de la potencia del sistema, el inversor, la estructura de montaje y las adecuaciones eléctricas. Al comparar cotizaciones, revisa también la generación estimada en kWh y qué incluye el trámite ante CFE.",
       },
     ],
   },
   comerciales: {
     path: "/paneles-solares-comerciales",
-    title: "Paneles solares para comercios y oficinas",
-    eyebrow: "Negocios y operación",
-    heroTitle: "¿Cómo se calcula el ahorro de un negocio?",
+    title: "Paneles solares comerciales en Torreón y Monterrey",
+    eyebrow: "Negocios, locales y oficinas",
+    heroTitle: "¿Cómo se estima el ahorro de un negocio?",
     heroDescription:
-      "Enerza TRC diseña e instala sistemas solares para locales, oficinas y bodegas en Torreón, La Laguna y Monterrey. Planeamos los trabajos según tus horarios de operación.",
-    metaTitle: "Paneles solares para negocios y oficinas",
+      "Enerza TRC diseña e instala paneles solares para negocios en Torreón, La Laguna y Monterrey. Evaluamos tu tarifa de CFE, los horarios de apertura y el consumo de los equipos.",
+    metaTitle: "Paneles solares comerciales en Torreón y Monterrey",
     metaDescription:
-      "Cotiza paneles solares para comercios en Torreón, La Laguna y Monterrey. Revisamos tu recibo de CFE y tus horarios para diseñar el sistema de tu negocio.",
+      "Cotiza paneles solares para negocios en Torreón y Monterrey. Revisamos tu tarifa de CFE y los horarios de tu local, oficina o bodega para estimar el ahorro.",
     keywords: [
-      "paneles solares para negocio",
-      "paneles solares comerciales",
-      "sistemas solares para locales",
+      "paneles solares comerciales en Torreón",
+      "paneles solares comerciales en Monterrey",
+      "paneles solares para negocios",
+      "sistemas fotovoltaicos para locales y oficinas",
     ],
     intro:
-      "Revisamos cuánta electricidad consume tu negocio y en qué horarios. Después comparamos ese consumo con la generación solar estimada y tu tarifa de CFE. Dos locales que pagan lo mismo pueden necesitar sistemas distintos si uno opera principalmente de día y el otro de noche.",
+      "Comparamos el consumo por horario con la generación solar prevista y revisamos los cargos de tu tarifa de CFE. Una oficina que cierra a las seis y una tienda con refrigeradores encendidos toda la noche pueden necesitar sistemas distintos aunque paguen lo mismo.",
     highlights: [
-      "Planeación de instalación por ventanas operativas",
-      "Diagnóstico de consumo y horarios de carga",
-      "Preparación para interconexión y documentación",
-      "Soporte técnico posterior",
+      {
+        title: "Paneles solares para negocios en Torreón",
+        description:
+          "En tiendas y restaurantes de La Laguna revisamos cuánto cambia el consumo de refrigeración y aire acondicionado durante los meses de calor.",
+        href: "/paneles-solares-torreon",
+      },
+      {
+        title: "Locales y oficinas en Monterrey",
+        description:
+          "Comparamos los días laborables con los fines de semana para estimar qué parte de la generación coincide con la actividad del negocio.",
+        href: "/paneles-solares-monterrey",
+      },
+      {
+        title: "Interconexión del local con CFE",
+        description:
+          "Revisamos qué medidor corresponde al negocio y qué documentación se necesita para preparar la solicitud de interconexión.",
+        href: "/tramites-cfe-paneles-solares",
+      },
+      {
+        title: "Mantenimiento durante la operación",
+        description:
+          "Coordinamos la revisión de paneles e inversores según los accesos al inmueble y las horas de menor actividad comercial.",
+        href: "/mantenimiento-paneles-solares",
+      },
     ],
     scope: [
-      "Locales comerciales",
-      "Oficinas",
-      "Bodegas con consumo relevante",
+      "Tiendas y restaurantes con refrigeración",
+      "Oficinas con climatización diurna",
+      "Bodegas y locales comerciales",
       "Negocios en expansión",
     ],
     process: [
-      "Lectura del historial de consumo",
-      "Revisión técnica del sitio",
-      "Diseño y propuesta por etapas si aplica",
-      "Instalación y seguimiento",
+      "Análisis del recibo de CFE y horarios de operación",
+      "Revisión del área de montaje y la instalación eléctrica",
+      "Propuesta de generación, inversión y ahorro estimado",
+      "Instalación y seguimiento del sistema",
     ],
     faq: [
       {
-        question: "¿Qué datos necesito para cotizar paneles solares para mi negocio?",
+        question: "¿Cómo cotizo paneles solares comerciales en Torreón?",
         answer:
-          "Comparte tu recibo de CFE, la ciudad y los horarios de apertura. Indica si hay equipos que siguen funcionando después del cierre, como refrigeradores, y si planeas ampliar el local. Estos datos ayudan a estimar la demanda y a preparar la revisión del inmueble.",
+          "Comparte la ubicación del local, tu recibo de CFE y los días y horarios de apertura. Indica qué equipos funcionan después del cierre y si planeas incorporar refrigeradores, hornos o aires acondicionados.",
       },
-      homeFaqs[5],
-      homeFaqs[6],
       {
-        question: "¿Pueden instalar sin detener completamente la operación?",
+        question: "¿Puedo instalar paneles en un local rentado en Monterrey?",
         answer:
-          "Depende del sitio y del alcance eléctrico, pero la planeación del proyecto busca reducir afectaciones y coordinar trabajos por etapas cuando es necesario.",
+          "Primero conviene confirmar con el propietario qué área de la azotea puedes usar y si autoriza el montaje. También revisamos el medidor del local, la duración prevista del arrendamiento y las condiciones del inmueble.",
+      },
+      {
+        question: "¿Cuánto cuesta instalar paneles solares en un negocio?",
+        answer:
+          "La inversión depende de la potencia requerida, la estructura de montaje, la distancia al tablero y las adecuaciones eléctricas. Para estimarla revisamos el consumo de tu negocio y las condiciones del sitio.",
+      },
+      {
+        question: "¿Es necesario cerrar el negocio durante la instalación?",
+        answer:
+          "Depende de los trabajos eléctricos y de los accesos al sitio. Podemos planear la instalación por etapas y acordar horarios de menor actividad para las tareas que requieran una interrupción.",
       },
     ],
   },
@@ -374,9 +431,9 @@ export const cityPages = {
     ],
     faq: [
       {
-        question: "¿Atienden solo Torreón?",
+        question: "¿Qué necesito para cotizar paneles solares para mi negocio en Torreón?",
         answer:
-          "No. La cobertura también contempla La Laguna en su conjunto, incluyendo Gómez Palacio, Lerdo, Matamoros y otras zonas cercanas.",
+          "Comparte tu recibo de CFE, la ubicación del local en La Laguna y los horarios de apertura. Indica si los refrigeradores u otros equipos funcionan también durante la noche.",
       },
       {
         question: "¿Instalan paneles solares industriales en Torreón y La Laguna?",
@@ -384,9 +441,9 @@ export const cityPages = {
           "Sí. Atendemos naves y plantas en Torreón, Gómez Palacio y Lerdo. Revisamos el consumo de maquinaria y climatización, los turnos y la superficie útil de la cubierta para preparar la propuesta.",
       },
       {
-        question: "¿El clima de La Laguna influye en el diseño?",
+        question: "¿Cómo influye el verano al elegir paneles solares para casa en Torreón?",
         answer:
-          "Sí. Las condiciones térmicas, el polvo y los patrones de consumo cambian la forma en que debe plantearse un sistema solar y su mantenimiento.",
+          "El uso de aire acondicionado puede aumentar el consumo de verano. Revisamos el historial de CFE de varios meses para calcular la demanda anual y después evaluamos el espacio disponible en el techo.",
       },
       {
         question: "¿Pueden revisar paneles ya instalados en La Laguna?",
@@ -422,9 +479,9 @@ export const cityPages = {
           "Sí. En la sección de proyectos puedes consultar una instalación fotovoltaica de Enerza TRC en Monterrey, Nuevo León.",
       },
       {
-        question: "¿Atienden la zona metropolitana?",
+        question: "¿Dónde instalan paneles solares residenciales en Monterrey?",
         answer:
-          "Sí. Atendemos Monterrey, Guadalupe, Apodaca, San Nicolás y San Pedro Garza García. Confirma la disponibilidad para tu ubicación al solicitar la cotización.",
+          "Atendemos casas en Monterrey, Guadalupe, Apodaca, San Nicolás y San Pedro Garza García. Comparte tu colonia y tu recibo de CFE para confirmar la cobertura y evaluar el consumo de tu hogar.",
       },
       {
         question: "¿Cómo cotizo paneles solares para mi negocio en Monterrey?",
