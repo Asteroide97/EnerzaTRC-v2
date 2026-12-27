@@ -49,6 +49,18 @@ export function CityLandingTemplate({
         ? "Estimamos la generación que coincide con los horarios de tu oficina, local o bodega."
         : "Evaluamos los horarios de tu negocio y el consumo de refrigeración y climatización en La Laguna.",
     },
+    "/mantenimiento-paneles-solares": {
+      title: `Mantenimiento de paneles solares en ${city}`,
+      description: isMonterreyPage
+        ? "Diagnosticamos alertas del inversor y caídas de generación, incluso en sistemas instalados por terceros."
+        : "Revisamos si el polvo afecta la generación y cotizamos limpieza y mantenimiento en La Laguna.",
+    },
+    "/tramites-cfe-paneles-solares": {
+      title: `Interconexión con CFE en ${city}`,
+      description: isMonterreyPage
+        ? "Identificamos el suministro del inmueble y revisamos tu expediente para dar seguimiento a la interconexión."
+        : "Te ayudamos a preparar el trámite para conectar tus paneles a la red en Torreón, Gómez Palacio y Lerdo.",
+    },
     "/paneles-solares-industriales": {
       title: `Paneles solares industriales en ${city}`,
       description: isMonterreyPage

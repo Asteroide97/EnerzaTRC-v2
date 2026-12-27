@@ -14,13 +14,18 @@ type ServicePageTemplateProps = {
   content: ServicePageContent;
 };
 
+const supportTypes = new Map([
+  ["/mantenimiento-paneles-solares", "Mantenimiento preventivo y correctivo de paneles solares"],
+  ["/tramites-cfe-paneles-solares", "Asesoría técnica y documental para la interconexión con CFE"],
+]);
+
 const installationTypes = new Map([
   ["/paneles-solares-residenciales", "Diseño e instalación de paneles solares residenciales"],
   ["/paneles-solares-comerciales", "Diseño e instalación de paneles solares comerciales"],
   ["/paneles-solares-industriales", "Diseño e instalación de paneles solares industriales"],
 ]);
 
-function InstallationSchema({ content, serviceType }: ServicePageTemplateProps & { serviceType: string }) {
+function ServiceSchema({ content, serviceType }: ServicePageTemplateProps & { serviceType: string }) {
   const url = new URL(content.path, businessConfig.domain).href;
   const service = {
     "@context": "https://schema.org",
@@ -50,12 +55,13 @@ function InstallationSchema({ content, serviceType }: ServicePageTemplateProps &
 }
 
 export function ServicePageTemplate({ content }: ServicePageTemplateProps) {
-  const serviceType = installationTypes.get(content.path);
+  const installationType = installationTypes.get(content.path);
+  const serviceType = installationType ?? supportTypes.get(content.path);
   const showCfeSupport = content.path === "/tramites-cfe-paneles-solares";
 
   return (
     <>
-      {serviceType && <InstallationSchema content={content} serviceType={serviceType} />}
+      {serviceType && <ServiceSchema content={content} serviceType={serviceType} />}
       <SEOJsonLd data={getFaqJsonLd(content.faq)} />
       <PageHero
         eyebrow={content.eyebrow}
@@ -104,7 +110,7 @@ export function ServicePageTemplate({ content }: ServicePageTemplateProps) {
           </div>
         </section>
 
-        {serviceType ? (
+        {installationType ? (
           <section className="space-y-8">
             <SectionHeading
               eyebrow="Instalacion profesional"

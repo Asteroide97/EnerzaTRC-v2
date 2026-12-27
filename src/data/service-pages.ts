@@ -1,5 +1,3 @@
-import { homeFaqs } from "@/data/site-content";
-
 export type ServicePageContent = {
   path: string;
   title: string;
@@ -259,99 +257,148 @@ export const servicePages: Record<string, ServicePageContent> = {
   },
   mantenimiento: {
     path: "/mantenimiento-paneles-solares",
-    title: "Mantenimiento de paneles solares",
-    eyebrow: "Limpieza, revisión y diagnóstico",
-    heroTitle: "Mantenimiento preventivo y correctivo para sistemas solares",
+    title: "Mantenimiento de paneles solares en Torreón y Monterrey",
+    eyebrow: "Limpieza y diagnóstico fotovoltaico",
+    heroTitle: "¿Por qué mis paneles solares generan menos energía?",
     heroDescription:
-      "Atención para limpieza, revisión eléctrica, diagnóstico de fallas, inversores, tableros y recuperación de desempeño.",
-    metaTitle: "Mantenimiento de paneles solares",
+      "Enerza TRC ofrece mantenimiento preventivo y correctivo en Torreón, La Laguna y Monterrey. Revisamos paneles, inversores y tableros, incluso si otra empresa instaló el sistema.",
+    metaTitle: "Mantenimiento de paneles solares en Torreón y Monterrey",
     metaDescription:
-      "Solicita mantenimiento de paneles solares en Torreón, La Laguna o Monterrey. Revisamos la generación, los inversores y los tableros para detectar fallas.",
+      "Cotiza limpieza y mantenimiento de paneles solares en Torreón y Monterrey. Enerza TRC revisa la generación y diagnostica fallas en inversores y tableros.",
     keywords: [
-      "mantenimiento de paneles solares",
-      "mantenimiento de sistemas solares",
-      "diagnostico paneles solares",
+      "mantenimiento de paneles solares en Torreón",
+      "mantenimiento de paneles solares en Monterrey",
+      "limpieza de paneles solares",
+      "diagnóstico de inversores solares",
     ],
     intro:
-      "Si tus paneles generan menos energía, compara periodos similares en el monitor y revisa si hay alertas del inversor. Enerza TRC puede diagnosticar la causa y proponer mantenimiento preventivo o correctivo.",
+      "La suciedad, las sombras y las fallas del inversor pueden reducir la generación. Si el recibo de CFE subió, compara primero los kWh que produjo el sistema en periodos similares. El importe también puede aumentar si usaste más electricidad.",
     highlights: [
-      "Limpieza controlada",
-      "Diagnóstico de componentes críticos",
-      "Revisión visual, eléctrica y funcional",
-      "Ruta de mantenimiento sugerida",
-    ],
-    scope: [
-      "Sistemas residenciales",
-      "Instalaciones comerciales",
-      "Sistemas instalados por terceros",
-      "Casos con caída de producción aparente",
-    ],
-    process: [
-      "Evaluación del estado general",
-      "Inspección y pruebas disponibles",
-      "Reporte de hallazgos y acciones",
-      "Mantenimiento preventivo o correctivo",
-    ],
-    faq: [
-      homeFaqs[2],
       {
-        question: "¿Cada cuánto se recomienda revisar un sistema solar?",
-        answer:
-          "La frecuencia depende de polvo, ambiente, acceso y comportamiento del sistema. Una revisión periódica ayuda a detectar desviaciones antes de que escalen.",
+        title: "Limpieza de paneles solares en Torreón",
+        description:
+          "En La Laguna revisamos si la acumulación de polvo coincide con una caída de generación y evaluamos los accesos para cotizar la limpieza.",
+        href: "/paneles-solares-torreon",
       },
       {
-        question: "¿También revisan inversores y tableros?",
+        title: "Mantenimiento de paneles en Monterrey",
+        description:
+          "Para una visita en Monterrey, Apodaca o Guadalupe, indica tu municipio, el tipo de inmueble y desde cuándo notas el cambio de rendimiento.",
+        href: "/paneles-solares-monterrey",
+      },
+      {
+        title: "Diagnóstico de generación e inversores",
+        description:
+          "Una captura del monitor con las fechas y las alertas ayuda a distinguir una interrupción de los datos de una caída en la producción de energía.",
+        href: "/panel-de-control",
+      },
+      {
+        title: "Mantenimiento preventivo y correctivo",
+        description:
+          "Una revisión preventiva permite detectar desgaste. Si ya hay una falla, identificamos los componentes afectados y proponemos las acciones correctivas.",
+        href: "/cotizar",
+      },
+    ],
+    scope: [
+      "Casas con paneles en azotea o techo inclinado",
+      "Comercios, oficinas y naves industriales",
+      "Sistemas instalados por otros proveedores",
+      "Equipos con alertas o caídas de generación",
+    ],
+    process: [
+      "Revisión del historial de generación y las alertas",
+      "Inspección de paneles, inversor y tableros",
+      "Reporte de hallazgos y propuesta de trabajo",
+      "Servicio acordado y revisión del funcionamiento",
+    ],
+    faq: [
+      {
+        question: "¿Cuánto cuesta el mantenimiento de paneles solares en Torreón?",
         answer:
-          "Sí. El mantenimiento contempla componentes clave del sistema, no solo la limpieza superficial de los paneles.",
+          "El precio depende del número de módulos, la altura, el acceso al techo y el tipo de revisión. Para cotizar, comparte tu colonia, cuántos paneles tienes y si necesitas limpieza o has detectado una falla.",
+      },
+      {
+        question: "¿Revisan en Monterrey sistemas que instaló otra empresa?",
+        answer:
+          "Sí. Enerza TRC revisa instalaciones de otros proveedores. Indica el municipio, la marca del inversor si la conoces y cualquier alerta que aparezca en la aplicación de monitoreo.",
+      },
+      {
+        question: "¿Cada cuánto se deben limpiar los paneles solares?",
+        answer:
+          "La frecuencia depende del polvo, las condiciones del entorno y el desempeño del sistema. Una caída sostenida frente a periodos de sol similares puede justificar una revisión para determinar si basta una limpieza o hace falta un diagnóstico eléctrico.",
       },
     ],
   },
   tramites: {
     path: "/tramites-cfe-paneles-solares",
-    title: "Trámite CFE para paneles solares",
-    eyebrow: "Interconexión y documentación",
-    heroTitle: "Acompañamiento técnico y documental para trámite CFE",
+    title: "Interconexión de paneles solares con CFE en Torreón y Monterrey",
+    eyebrow: "Trámites de generación distribuida",
+    heroTitle: "¿Cómo inicio el trámite de interconexión con CFE?",
     heroDescription:
-      "Enerza TRC ayuda a ordenar la documentación del proyecto y avanzar en la ruta de interconexión con una visión práctica.",
-    metaTitle: "Interconexión de paneles solares con CFE",
+      "Enerza TRC te ayuda a preparar el expediente de tu casa, negocio o nave industrial en Torreón, La Laguna o Monterrey y a dar seguimiento a la solicitud de interconexión.",
+    metaTitle: "Interconexión con CFE en Torreón y Monterrey",
     metaDescription:
-      "Solicita apoyo para el trámite de interconexión de paneles solares con CFE. Revisamos el proyecto y la documentación de tu casa, negocio o planta industrial.",
+      "¿Instalarás paneles solares en Torreón o Monterrey? Enerza TRC te ayuda a revisar documentos y dar seguimiento al trámite de interconexión con CFE.",
     keywords: [
-      "tramite cfe paneles solares",
-      "interconexion cfe paneles solares",
-      "cfe paneles solares",
+      "interconexión de paneles solares con CFE en Torreón",
+      "trámite de interconexión con CFE en Monterrey",
+      "seguimiento de solicitud de generación distribuida",
     ],
     intro:
-      "Enerza TRC revisa los datos de la instalación y te ayuda a preparar la documentación para la interconexión. CFE evalúa la solicitud y determina si procede.",
+      "Para iniciar una solicitud de generación distribuida, acude a tu suministrador de electricidad. El suministrador te asigna un número de solicitud. Enerza TRC te apoya con la revisión técnica y documental. CFE Distribución evalúa la solicitud y determina si procede.",
     highlights: [
-      "Orden documental del proyecto",
-      "Acompañamiento sobre interconexión",
-      "Seguimiento alineado con la instalación",
-      "Comunicación clara sobre lo que depende del cliente y del proveedor",
-    ],
-    scope: [
-      "Proyectos residenciales",
-      "Instalaciones comerciales",
-      "Proyectos industriales",
-      "Casos con documentación incompleta",
-    ],
-    process: [
-      "Revisión del tipo de proyecto",
-      "Integración documental",
-      "Seguimiento a la ruta de interconexión",
-      "Coordinación con puesta en marcha",
-    ],
-    faq: [
-      homeFaqs[3],
       {
-        question: "¿Puedo cotizar solo el apoyo con trámite CFE?",
-        answer:
-          "Sí. Enerza TRC puede revisar el caso y definir si el alcance es acompañamiento documental, regularización o trámite ligado a una instalación nueva.",
+        title: "Trámite de interconexión en Torreón",
+        description:
+          "Para revisar tu proyecto en La Laguna, indica el municipio y si los paneles ya están instalados. Ten a mano el recibo del suministro correspondiente.",
+        href: "/paneles-solares-torreon",
       },
       {
-        question: "¿El trámite reemplaza la evaluación técnica?",
+        title: "Interconexión de paneles en Monterrey",
+        description:
+          "Si tu local o nave en el área metropolitana comparte inmueble con otros negocios, identifica qué medidor y suministro corresponden al proyecto.",
+        href: "/paneles-solares-monterrey",
+      },
+      {
+        title: "Revisión de documentación técnica",
+        description:
+          "Comparamos los datos del suministro con la potencia prevista y la información de paneles e inversores para detectar faltantes antes de presentar el expediente.",
+        href: "/cotizar",
+      },
+      {
+        title: "Consultar mi solicitud en CFE Distribución",
+        description:
+          "En el portal oficial de generación distribuida puedes consultar el estado del trámite. Ten a mano el número de solicitud y el acceso al correo registrado.",
+        href: "https://app.cfe.mx/Aplicaciones/GeneracionDistribuida/",
+      },
+    ],
+    scope: [
+      "Viviendas con paneles solares",
+      "Locales y oficinas con suministro propio",
+      "Naves y plantas industriales",
+      "Instalaciones existentes con documentación pendiente",
+    ],
+    process: [
+      "Identificación del suministro y del punto de interconexión",
+      "Revisión de los datos del sistema fotovoltaico",
+      "Preparación del expediente para el suministrador",
+      "Seguimiento de la solicitud y de las observaciones recibidas",
+    ],
+    faq: [
+      {
+        question: "¿Qué datos necesita Enerza para revisar mi trámite en Torreón?",
         answer:
-          "No. La instalación, el dimensionamiento y la documentación deben estar alineados.",
+          "Para la revisión inicial nos sirven tu ubicación, el recibo del servicio y los datos disponibles de los paneles y el inversor. El suministrador te indicará los requisitos formales que correspondan a tu proyecto.",
+      },
+      {
+        question: "¿Puedo solicitar únicamente apoyo con la interconexión en Monterrey?",
+        answer:
+          "Sí. Si ya tienes una instalación en Monterrey o su zona metropolitana, indica qué documentos conservas y si ya recibiste un número de solicitud. Con esos datos podemos cotizar el acompañamiento pendiente.",
+      },
+      {
+        question: "¿Cuánto tarda CFE en aprobar la interconexión?",
+        answer:
+          "El plazo depende de la revisión del proyecto y de las observaciones que deban atenderse. Enerza TRC puede ayudarte a dar seguimiento, pero la resolución corresponde a CFE Distribución. Consulta el estado de tu solicitud en su portal oficial.",
       },
     ],
   },
