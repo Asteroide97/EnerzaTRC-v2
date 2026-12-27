@@ -36,12 +36,14 @@ export function SiteAnalytics() {
       });
       window.gtag("js", new Date());
       window.gtag("config", measurementId, {
-        send_page_view: false,
+        send_page_view: true,
         allow_google_signals: false,
         allow_ad_personalization_signals: false,
         page_location: location.origin + pathname,
         page_referrer: referrerOrigin(),
       });
+      // The initial config already records this view. Only track route changes manually.
+      lastPage.current = location.origin + pathname;
       const tag = document.createElement("script");
       tag.async = true;
       tag.src = "https://www.googletagmanager.com/gtag/js?id=" + measurementId;
