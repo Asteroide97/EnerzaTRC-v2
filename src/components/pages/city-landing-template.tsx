@@ -49,6 +49,12 @@ export function CityLandingTemplate({
         ? "Estimamos la generación que coincide con los horarios de tu oficina, local o bodega."
         : "Evaluamos los horarios de tu negocio y el consumo de refrigeración y climatización en La Laguna.",
     },
+    "/bombeo-solar": {
+      title: isMonterreyPage ? "Bombeo solar para ranchos en Nuevo León" : "Bombeo solar para riego en La Laguna",
+      description: isMonterreyPage
+        ? "Evaluamos pozos, depósitos y bebederos de ganado. Indica tu municipio y cuánta agua necesitas al día."
+        : "Revisamos el caudal del pozo y la presión de riego en parcelas de Torreón, Gómez Palacio y Lerdo.",
+    },
     "/mantenimiento-paneles-solares": {
       title: `Mantenimiento de paneles solares en ${city}`,
       description: isMonterreyPage

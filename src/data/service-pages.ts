@@ -8,7 +8,7 @@ export type ServicePageContent = {
   metaDescription: string;
   keywords: string[];
   intro: string;
-  highlights: Array<string | { title: string; description: string; href: string }>;
+  highlights: Array<{ title: string; description: string; href: string }>;
   scope: string[];
   process: string[];
   faq: {
@@ -404,50 +404,75 @@ export const servicePages: Record<string, ServicePageContent> = {
   },
   bombeo: {
     path: "/bombeo-solar",
-    title: "Bombeo solar",
-    eyebrow: "Agrícola y rural",
-    heroTitle: "Bombeo solar para ranchos, pozos y operación agrícola",
+    title: "Bombeo solar para ranchos, pozos y riego agrícola",
+    eyebrow: "La Laguna, Coahuila, Durango y Nuevo León",
+    heroTitle: "¿Cómo elegir una bomba solar para mi pozo?",
     heroDescription:
-      "Soluciones para llevar energía útil a operación rural con revisión de demanda, sitio y condiciones de trabajo.",
-    metaTitle: "Bombeo solar para riego, pozos y ranchos",
+      "Enerza TRC evalúa e instala sistemas de bombeo solar para riego, llenado de depósitos y bebederos de ganado en La Laguna, Coahuila, Durango y Nuevo León. Confirma la cobertura de tu predio al cotizar.",
+    metaTitle: "Bombeo solar en La Laguna, Coahuila, Durango y Nuevo León",
     metaDescription:
-      "Bombeo solar para ranchos, agricultura, pozos y zonas rurales en Coahuila, Durango, Monterrey y otras zonas del norte de México.",
-    keywords: ["bombeo solar", "paneles solares para pozo", "bombeo solar agricola"],
+      "Cotiza bombeo solar para ranchos, pozos y riego agrícola en La Laguna, Coahuila, Durango y Nuevo León. Revisamos caudal, desnivel y distancia de bombeo.",
+    keywords: [
+      "bombeo solar en La Laguna",
+      "bombas solares para pozos en Coahuila",
+      "riego agrícola con paneles solares en Durango",
+      "bombeo solar para ranchos en Nuevo León",
+    ],
     intro:
-      "Para dimensionar el bombeo solar para riego, revisamos cuánta agua necesitas al día, la altura desde el punto de extracción hasta la descarga y las horas disponibles para bombear.",
+      "Primero calculamos cuánta agua necesitas al día y en cuántas horas debes entregarla. Después revisamos el nivel del agua mientras la bomba trabaja, el desnivel hasta la descarga, la tubería y la presión requerida. Con esos datos estimamos la potencia de la bomba y los paneles.",
     highlights: [
-      "Evaluación del uso esperado",
-      "Dimensionamiento del arreglo y bombeo",
-      "Enfoque en operación rural",
-      "Cobertura regional para proyectos agrícolas",
+      {
+        title: "Riego agrícola en La Laguna",
+        description:
+          "Para parcelas en Torreón, Gómez Palacio o Lerdo, indica la superficie, el cultivo y si riegas por goteo, aspersión o gravedad. Así podemos revisar el caudal y la presión que necesita cada sector.",
+        href: "/paneles-solares-torreon",
+      },
+      {
+        title: "Bombas solares para pozos en Coahuila y Durango",
+        description:
+          "La profundidad total del pozo y el nivel del agua al bombear son medidas distintas. Si tienes un aforo del pozo, comparte el caudal medido y el nivel del agua durante la prueba.",
+        href: "/zonas-de-atencion",
+      },
+      {
+        title: "Bombeo solar para ranchos en Nuevo León",
+        description:
+          "Para abastecer bebederos, indica el consumo diario de agua, la distancia desde el pozo y la capacidad del depósito. Revisamos si conviene almacenar agua para usarla después de la puesta del sol.",
+        href: "/paneles-solares-monterrey",
+      },
+      {
+        title: "Cotización de un sistema de bombeo solar",
+        description:
+          "Selecciona «Bombeo solar» en el formulario. En el mensaje incluye la ubicación del predio, los litros diarios y la distancia de bombeo. Si ya tienes bomba, indica el modelo.",
+        href: "/cotizar",
+      },
     ],
     scope: [
-      "Ranchos",
-      "Pozos",
-      "Agricultura",
-      "Sitios rurales con acceso energético limitado",
+      "Extracción de agua de pozo para uso agropecuario",
+      "Riego por sectores en parcelas agrícolas",
+      "Abastecimiento de bebederos para ganado",
+      "Llenado de tanques y depósitos en predios rurales",
     ],
     process: [
-      "Diagnóstico de demanda",
-      "Revisión técnica del punto de trabajo",
-      "Propuesta solar y de bombeo",
-      "Instalación y validación operativa",
+      "Estimación del volumen diario y del caudal requerido",
+      "Revisión del pozo, la tubería y el punto de descarga",
+      "Selección de bomba, controlador y paneles solares",
+      "Instalación y comprobación del caudal en el sitio",
     ],
     faq: [
       {
-        question: "¿El bombeo solar aplica solo para zonas remotas?",
+        question: "¿Cuántos paneles solares necesito para una bomba de agua?",
         answer:
-          "No necesariamente. También puede ser útil cuando se busca una operación más eficiente o independiente en entornos agrícolas y rurales.",
+          "Depende de la potencia de la bomba, las horas de operación y la energía solar disponible en el predio. Por ejemplo, entregar 12 000 litros en seis horas exige un caudal promedio de 2 000 litros por hora. Para calcular los paneles también necesitamos conocer la altura de bombeo y la presión.",
       },
       {
-        question: "¿Atienden proyectos agrícolas fuera de Torreón?",
+        question: "¿Puedo usar la bomba que ya tengo en mi rancho?",
         answer:
-          "Sí. Enerza TRC comunica cobertura regional en Coahuila, Durango, Monterrey, Nuevo León y otras zonas del norte de México según el proyecto.",
+          "Es posible si sus características eléctricas e hidráulicas son compatibles con el sistema propuesto. Para evaluarlo, comparte el modelo, la potencia, el voltaje y los datos de caudal y altura que tengas disponibles.",
       },
       {
-        question: "¿Se requiere visita para cotizar?",
+        question: "¿Cuánto cuesta instalar bombeo solar para riego?",
         answer:
-          "En muchos casos sí, porque el dimensionamiento depende de variables del sitio y del requerimiento de operación.",
+          "El costo depende del caudal, la altura de bombeo, la presión de riego y los equipos que se puedan aprovechar. Indica tu municipio en Coahuila, Durango o Nuevo León y las condiciones del predio para revisar la cobertura y determinar si hace falta una visita.",
       },
     ],
   },

@@ -7,9 +7,9 @@ import { PageHero } from "@/components/pages/page-hero";
 import { AreasServed } from "@/components/sections/areas-served";
 
 export const metadata = createMetadata({
-  title: "Zonas de atencion | Paneles solares en La Laguna y Monterrey",
+  title: "Zonas de atención | Paneles solares en La Laguna y Monterrey",
   description:
-    "Enerza TRC atiende proyectos solares en Torreon, La Laguna, Monterrey, Nuevo Leon y el norte de Mexico. Instalacion, mantenimiento y tramite CFE.",
+    "Consulta la cobertura de Enerza TRC para paneles solares, mantenimiento, trámites CFE y bombeo solar en La Laguna, Coahuila, Durango y Nuevo León.",
   path: "/zonas-de-atencion",
   keywords: [
     "paneles solares Torreon",
@@ -22,19 +22,24 @@ export const metadata = createMetadata({
 
 const regionalNotes = [
   {
-    title: "Torreon y La Laguna",
+    title: "Torreón y La Laguna",
     description:
-      "Atencion para instalacion, mantenimiento, tramite CFE y seguimiento postinstalacion.",
+      "Instalación de paneles, mantenimiento, trámites ante CFE y bombeo solar para riego en La Laguna.",
   },
   {
-    title: "Monterrey y Nuevo Leon",
+    title: "Monterrey y Nuevo León",
     description:
-      "Atendemos hogares, negocios e industria. Comparte tu municipio para confirmar la cobertura.",
+      "Atendemos hogares, negocios e industria. En ranchos de Nuevo León evaluamos el suministro de agua a bebederos y depósitos.",
   },
   {
-    title: "Norte de Mexico",
+    title: "Coahuila y Durango",
     description:
-      "Enerza TRC tambien atiende proyectos regionales en Coahuila, Durango y otras zonas del norte segun el caso.",
+      (
+        <Link href="/bombeo-solar">
+          Consulta el servicio de bombeo solar para pozos y ranchos en Coahuila y Durango.
+          Comparte tu municipio para confirmar la cobertura.
+        </Link>
+      ),
   },
 ];
 
@@ -43,8 +48,8 @@ export default function ZonasDeAtencionPage() {
     <>
       <PageHero
         eyebrow="Cobertura"
-        title="Zonas de atencion para proyectos solares"
-        description="Enerza TRC atiende Torreon, La Laguna, Monterrey, Nuevo Leon y otras zonas del norte de Mexico."
+        title="Zonas de atención para proyectos solares"
+        description="Enerza TRC atiende Torreón, La Laguna, Monterrey y otras zonas del norte de México según el proyecto."
         actions={
           <>
             <CTAButton href="/cotizar" showArrow>
@@ -62,8 +67,8 @@ export default function ZonasDeAtencionPage() {
         <section className="space-y-8">
           <SectionHeading
             eyebrow="Cobertura"
-            title="Atencion regional para distintos tipos de proyecto"
-            description="Enerza TRC trabaja proyectos solares para hogares, negocios, industria y operacion agricola."
+            title="Atención regional para distintos tipos de proyecto"
+            description="Enerza TRC desarrolla proyectos solares para hogares, negocios, industria y agricultura."
           />
           <div className="grid gap-6 lg:grid-cols-3">
             {regionalNotes.map((note, index) => (

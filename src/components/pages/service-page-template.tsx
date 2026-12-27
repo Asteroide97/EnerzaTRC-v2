@@ -15,6 +15,7 @@ type ServicePageTemplateProps = {
 };
 
 const supportTypes = new Map([
+  ["/bombeo-solar", "Diseño e instalación de bombeo solar para ranchos, pozos y riego agrícola"],
   ["/mantenimiento-paneles-solares", "Mantenimiento preventivo y correctivo de paneles solares"],
   ["/tramites-cfe-paneles-solares", "Asesoría técnica y documental para la interconexión con CFE"],
 ]);
@@ -36,10 +37,12 @@ function ServiceSchema({ content, serviceType }: ServicePageTemplateProps & { se
     serviceType,
     description: content.heroDescription,
     provider: { "@id": new URL("/#enerza", businessConfig.domain).href },
-    areaServed: ["Torreón, Coahuila", "Monterrey, Nuevo León"].map((name) => ({
-      "@type": "City",
-      name,
-    })),
+    areaServed: content.path === "/bombeo-solar"
+      ? [
+          { "@type": "Place", name: "La Laguna" },
+          ...["Coahuila", "Durango", "Nuevo León"].map((name) => ({ "@type": "State", name })),
+        ]
+      : ["Torreón, Coahuila", "Monterrey, Nuevo León"].map((name) => ({ "@type": "City", name })),
   };
   const breadcrumbs = getBreadcrumbJsonLd([
     { name: "Inicio", item: businessConfig.domain + "/" },
@@ -89,20 +92,16 @@ export function ServicePageTemplate({ content }: ServicePageTemplateProps) {
           </div>
           <div className="section-rule grid gap-6 pt-1">
             {content.highlights.map((item, index) => (
-              <div key={typeof item === "string" ? item : item.href} className="grid gap-4 py-5 lg:grid-cols-[120px_1fr]">
+              <div key={item.href} className="grid gap-4 py-5 lg:grid-cols-[120px_1fr]">
                 <div className="font-heading text-4xl font-semibold text-foreground/28">
                   {String(index + 1).padStart(2, "0")}
                 </div>
                 <div className="space-y-3">
                   <h2 className="font-heading text-2xl font-semibold">
-                    {typeof item === "string" ? item : (
-                      <Link href={item.href}>{item.title}</Link>
-                    )}
+                    <Link href={item.href}>{item.title}</Link>
                   </h2>
                   <p className="text-sm leading-7 text-muted-foreground">
-                    {typeof item === "string"
-                      ? "Servicio orientado a consumo real, seguridad electrica y acompanamiento durante el proyecto."
-                      : item.description}
+                    {item.description}
                   </p>
                 </div>
               </div>
@@ -177,10 +176,11 @@ export function ServicePageTemplate({ content }: ServicePageTemplateProps) {
         <section className="cut-corner border border-foreground/14 bg-secondary p-6 text-secondary-foreground lg:p-8">
           <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-3xl">
-              <p className="field-label text-primary">Que incluye</p>
+              <p className="field-label text-primary">{content.path === "/bombeo-solar" ? "Qué incluye" : "Que incluye"}</p>
               <p className="mt-3 text-sm leading-7 text-slate-300">
-                Diagnostico, propuesta tecnica, instalacion ordenada y
-                acompanamiento segun el alcance del servicio.
+                {content.path === "/bombeo-solar"
+                  ? "Evaluación de la demanda de agua, propuesta de equipos e instalación según las condiciones del predio."
+                  : "Diagnostico, propuesta tecnica, instalacion ordenada y acompanamiento segun el alcance del servicio."}
               </p>
             </div>
             <CTAButton href="/cotizar" size="lg" showArrow>
