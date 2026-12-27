@@ -35,6 +35,16 @@ export function CityLandingTemplate({
 }: CityLandingTemplateProps) {
   const isMonterreyPage = title.toLowerCase().includes("monterrey");
 
+  const industrialService = isMonterreyPage
+    ? {
+        title: "Paneles solares industriales en Monterrey",
+        description: "Evaluamos el consumo por turno y la superficie de la nave en Monterrey, Apodaca y Guadalupe.",
+      }
+    : {
+        title: "Paneles solares industriales en Torreón",
+        description: "Revisamos el consumo de maquinaria y climatización en naves de Torreón y La Laguna.",
+      };
+
   return (
     <>
       <SEOJsonLd data={getFaqJsonLd(faq)} />
@@ -104,7 +114,11 @@ export function CityLandingTemplate({
           </div>
           <div>
             {homeServices.map((service) => (
-              <ServiceCard key={service.href} {...service} />
+              <ServiceCard
+                key={service.href}
+                {...service}
+                {...(service.href === "/paneles-solares-industriales" ? industrialService : {})}
+              />
             ))}
           </div>
         </section>

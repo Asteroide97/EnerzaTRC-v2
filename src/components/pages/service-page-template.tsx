@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { CTAButton } from "@/components/common/cta-button";
 import { Container } from "@/components/common/container";
 import { SectionHeading } from "@/components/common/section-heading";
@@ -51,15 +52,20 @@ export function ServicePageTemplate({ content }: ServicePageTemplateProps) {
           </div>
           <div className="section-rule grid gap-6 pt-1">
             {content.highlights.map((item, index) => (
-              <div key={item} className="grid gap-4 py-5 lg:grid-cols-[120px_1fr]">
+              <div key={typeof item === "string" ? item : item.href} className="grid gap-4 py-5 lg:grid-cols-[120px_1fr]">
                 <div className="font-heading text-4xl font-semibold text-foreground/28">
                   {String(index + 1).padStart(2, "0")}
                 </div>
                 <div className="space-y-3">
-                  <h2 className="font-heading text-2xl font-semibold">{item}</h2>
+                  <h2 className="font-heading text-2xl font-semibold">
+                    {typeof item === "string" ? item : (
+                      <Link href={item.href}>{item.title}</Link>
+                    )}
+                  </h2>
                   <p className="text-sm leading-7 text-muted-foreground">
-                    Servicio orientado a consumo real, seguridad electrica y
-                    acompanamiento durante el proyecto.
+                    {typeof item === "string"
+                      ? "Servicio orientado a consumo real, seguridad electrica y acompanamiento durante el proyecto."
+                      : item.description}
                   </p>
                 </div>
               </div>

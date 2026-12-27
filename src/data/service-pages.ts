@@ -10,7 +10,7 @@ export type ServicePageContent = {
   metaDescription: string;
   keywords: string[];
   intro: string;
-  highlights: string[];
+  highlights: Array<string | { title: string; description: string; href: string }>;
   scope: string[];
   process: string[];
   faq: {
@@ -123,55 +123,80 @@ export const servicePages: Record<string, ServicePageContent> = {
   },
   industriales: {
     path: "/paneles-solares-industriales",
-    title: "Paneles solares industriales para naves y plantas",
-    eyebrow: "Naves, plantas y alto consumo",
+    title: "Paneles solares industriales en Torreón y Monterrey",
+    eyebrow: "Naves y plantas de producción",
     heroTitle: "¿Cuántos paneles necesita una nave industrial?",
     heroDescription:
-      "Enerza TRC diseña e instala sistemas fotovoltaicos para naves y plantas en Torreón, La Laguna y Monterrey. Evaluamos los turnos de producción, el consumo eléctrico y la cubierta disponible.",
-    metaTitle: "Paneles solares para naves industriales y plantas",
+      "Enerza TRC diseña e instala sistemas fotovoltaicos para naves y plantas en La Laguna y el área metropolitana de Monterrey. Cotiza con tu recibo de CFE y los horarios de producción.",
+    metaTitle: "Paneles solares industriales en Torreón y Monterrey",
     metaDescription:
-      "Cotiza paneles solares industriales en Torreón, La Laguna y Monterrey. Evaluamos el consumo de tu planta, los turnos y el espacio disponible en la nave.",
+      "Cotiza paneles solares industriales en Torreón y Monterrey con Enerza TRC. Evaluamos el consumo por turno, el espacio de la nave y tus planes de expansión.",
     keywords: [
-      "paneles solares industriales",
-      "sistemas solares industriales",
-      "energia solar para industria",
+      "paneles solares industriales en Torreón",
+      "paneles solares industriales en Monterrey",
+      "paneles solares para naves industriales",
+      "sistemas fotovoltaicos para plantas de producción",
     ],
     intro:
-      "La cantidad depende del consumo en kilovatios hora (kWh), los horarios de producción, la generación estimada por panel y el espacio útil de la cubierta. Para dimensionar el sistema, contrastamos el historial de consumo con las condiciones de la nave y el crecimiento previsto de la planta.",
+      "La cantidad depende del consumo en kWh que buscas cubrir y de la generación estimada por panel en el mismo periodo. Después revisamos si los módulos caben en la cubierta, qué zonas reciben sombra y cuánta energía consume la planta durante las horas de sol.",
     highlights: [
-      "Análisis técnico previo a la propuesta",
-      "Lectura de cargas y crecimiento esperado",
-      "Implementación con enfoque en seguridad",
-      "Ruta de mantenimiento para continuidad operativa",
+      {
+        title: "Naves industriales en Torreón y La Laguna",
+        description:
+          "Comparamos los meses de mayor uso de climatización con el resto del año para distinguir el consumo de verano del de la maquinaria.",
+        href: "/paneles-solares-torreon",
+      },
+      {
+        title: "Plantas en Monterrey y su zona metropolitana",
+        description:
+          "Para una planta en Monterrey, Apodaca o Guadalupe, revisamos qué equipos operan de día y cuáles siguen activos en el turno nocturno.",
+        href: "/paneles-solares-monterrey",
+      },
+      {
+        title: "Interconexión de la nave con CFE",
+        description:
+          "Revisamos los datos del suministro y la instalación eléctrica para preparar la documentación del proyecto de interconexión.",
+        href: "/tramites-cfe-paneles-solares",
+      },
+      {
+        title: "Mantenimiento de paneles industriales",
+        description:
+          "El polvo, los accesos al techo y los horarios de producción ayudan a definir cuándo revisar los paneles y los inversores.",
+        href: "/mantenimiento-paneles-solares",
+      },
     ],
     scope: [
-      "Naves industriales",
-      "Procesos con demanda constante",
-      "Operaciones con espacios amplios de cubierta",
-      "Instalaciones con necesidad de escalabilidad",
+      "Naves industriales con maquinaria de uso diurno",
+      "Plantas de producción con varios turnos",
+      "Bodegas con refrigeración o climatización",
+      "Instalaciones que ampliarán su capacidad de producción",
     ],
     process: [
-      "Revisión de consumo y restricciones técnicas",
-      "Diagnóstico del sitio",
-      "Propuesta solar con alcance definido",
-      "Instalación, pruebas y seguimiento",
+      "Revisión de recibos de CFE y horarios de operación",
+      "Evaluación de cubierta, sombras e instalación eléctrica",
+      "Propuesta de potencia, distribución y generación estimada",
+      "Instalación, pruebas y seguimiento de la generación",
     ],
     faq: [
       {
         question: "¿Qué influye en el costo de instalar paneles solares industriales?",
         answer:
-          "El costo depende de la potencia que necesita la planta, la estructura de montaje y las adecuaciones eléctricas del sitio. Para preparar una propuesta, comparte tu recibo de CFE, la ubicación de la nave y los turnos de trabajo. La revisión técnica permite precisar el alcance.",
-      },
-      homeFaqs[6],
-      {
-        question: "¿Trabajan proyectos fuera de La Laguna?",
-        answer:
-          "Sí. Enerza TRC presenta cobertura regional y puede atender proyectos industriales en Monterrey, Nuevo León, Coahuila, Durango y otras zonas del norte de México.",
+          "El costo depende de la potencia del sistema, la estructura de montaje y las adecuaciones eléctricas. Para comparar propuestas, revisa cuántos kWp incluye cada una, qué generación anual estima en kWh y qué trabajos de instalación y mantenimiento cubre.",
       },
       {
-        question: "¿La propuesta puede contemplar crecimiento futuro?",
+        question: "¿Qué necesito para cotizar paneles solares industriales en Torreón?",
         answer:
-          "Sí. Cuando el sitio y la operación lo permiten, la ingeniería puede plantearse para escalar por etapas.",
+          "Comparte la ubicación de la nave, tu recibo de CFE y los turnos de trabajo. Si el uso de climatización cambia en verano, los recibos de varios meses ayudan a estimar el consumo anual de la planta.",
+      },
+      {
+        question: "¿Cómo se evalúa una planta con turno nocturno en Monterrey?",
+        answer:
+          "Separamos el consumo diurno del nocturno y comparamos el primero con la generación solar prevista. Dos plantas con el mismo consumo mensual pueden necesitar propuestas distintas si una concentra la producción de noche.",
+      },
+      {
+        question: "¿Puedo ampliar el sistema si agrego una línea de producción?",
+        answer:
+          "Depende del espacio disponible, la instalación eléctrica y las condiciones de interconexión. Indica qué equipos planeas añadir y cuántas horas funcionarán para evaluar una ampliación por etapas.",
       },
     ],
   },
@@ -354,9 +379,9 @@ export const cityPages = {
           "No. La cobertura también contempla La Laguna en su conjunto, incluyendo Gómez Palacio, Lerdo, Matamoros y otras zonas cercanas.",
       },
       {
-        question: "¿Enerza TRC también trabaja en Monterrey y Nuevo León?",
+        question: "¿Instalan paneles solares industriales en Torreón y La Laguna?",
         answer:
-          "Sí. También instalamos paneles solares en Monterrey y su zona metropolitana. Comparte tu municipio para confirmar la cobertura.",
+          "Sí. Atendemos naves y plantas en Torreón, Gómez Palacio y Lerdo. Revisamos el consumo de maquinaria y climatización, los turnos y la superficie útil de la cubierta para preparar la propuesta.",
       },
       {
         question: "¿El clima de La Laguna influye en el diseño?",
@@ -407,9 +432,9 @@ export const cityPages = {
           "Comparte tu recibo de CFE, el municipio y los horarios del negocio. Si tienes refrigeradores u otros equipos que funcionan de noche, indícalo para evaluar el consumo fuera de las horas de sol.",
       },
       {
-        question: "¿Qué datos necesitan para evaluar una nave industrial en Nuevo León?",
+        question: "¿Cómo cotizo paneles solares industriales en Monterrey?",
         answer:
-          "El historial de consumo, los turnos de producción y la superficie disponible en la cubierta ayudan a estimar el tamaño del sistema. Indica también si planeas ampliar la planta.",
+          "Indica el municipio de la nave, comparte tu recibo de CFE y detalla los turnos de producción. En Monterrey, Apodaca y Guadalupe también evaluamos el espacio de la cubierta y las ampliaciones previstas.",
       },
     ],
   },
