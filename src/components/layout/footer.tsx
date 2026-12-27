@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SiteAnalytics } from "@/components/common/site-analytics";
 import { Container } from "@/components/common/container";
 import { CTAButton } from "@/components/common/cta-button";
 import { SiteLogo } from "@/components/layout/site-logo";
@@ -71,6 +72,9 @@ export function Footer() {
               <Link href="/privacidad" className="transition hover:text-white">
                 Privacidad
               </Link>
+            </li>
+            <li>
+              <SiteAnalytics />
             </li>
             <li>
               <Link

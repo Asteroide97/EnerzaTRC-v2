@@ -5,7 +5,6 @@ import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { StickyMobileCTA } from "@/components/layout/sticky-mobile-cta";
 import { LocalBusinessSchema } from "@/components/common/local-business-schema";
-import { SiteAnalytics } from "@/components/common/site-analytics";
 import { WhatsAppFloatingButton } from "@/components/common/whatsapp-floating-button";
 import { businessConfig } from "@/config/business";
 import "@/app/globals.css";
@@ -69,7 +68,6 @@ export default function RootLayout({
     <html lang="es-MX">
       <body className={`${mainFont.variable} min-h-screen`}>
         <LocalBusinessSchema />
-        <SiteAnalytics />
         <Header />
         <main className="pb-24 md:pb-0">{children}</main>
         <Footer />

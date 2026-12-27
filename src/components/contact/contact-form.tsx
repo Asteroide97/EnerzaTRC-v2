@@ -15,13 +15,7 @@ import {
   type ContactFormValues,
 } from "@/lib/validators/contact";
 import { buildQuoteWhatsAppMessage, getWhatsAppHref } from "@/lib/contact";
-
-declare global {
-  interface Window {
-    dataLayer?: unknown[];
-    gtag?: (...args: unknown[]) => void;
-  }
-}
+import { trackQuote } from "@/lib/analytics";
 
 const selectClassName =
   "h-11 w-full rounded-2xl border border-border bg-white px-4 text-base text-foreground";
@@ -114,10 +108,7 @@ export function ContactForm({
       const popup = window.open("about:blank", "_blank");
       if (popup) popup.opener = null;
 
-      window.gtag?.("event", "generate_lead", {
-        event_category: "contact",
-        event_label: values.service,
-      });
+      trackQuote(values.service);
 
       if (popup) {
         popup.location.replace(whatsappHref);

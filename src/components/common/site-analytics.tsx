@@ -1,73 +1,131 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
+import { ShieldCheck } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { measurePage, privacySignal, stopAnalytics, trackWhatsApp } from "@/lib/analytics";
 
-const measurementId = "G-334JHQX196";
+const key = "enerza.analytics.v1";
+type Choice = "accepted" | "declined" | "pending" | "blocked";
 
-function referrerOrigin() {
+function readChoice(): Choice {
+  if (privacySignal()) return "blocked";
   try {
-    return new URL(document.referrer).origin;
+    const stored = localStorage.getItem(key);
+    if (stored === "accepted" || stored === "declined") return stored;
   } catch {
-    return "";
+    // Keep the choice in memory if browser storage is blocked.
   }
+  return "pending";
 }
 
 export function SiteAnalytics() {
   const pathname = usePathname();
-  const lastPage = useRef("");
+  const [choice, setChoice] = useState<Choice>();
+  const [open, setOpen] = useState(false);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const panel = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    if (location.hostname !== "www.enerzatrc.com.mx" || navigator.doNotTrack === "1") return;
-    if (("globalPrivacyControl" in navigator && navigator.globalPrivacyControl) || !pathname) return;
-
-    if (!window.gtag) {
-      const queue = (window.dataLayer ??= []);
-      window.gtag = function () {
-        // The Google tag consumes the arguments object, not an array.
-        // eslint-disable-next-line prefer-rest-params
-        queue.push(arguments);
-      };
-      window.gtag("consent", "default", {
-        analytics_storage: "denied",
-        ad_storage: "denied",
-        ad_user_data: "denied",
-        ad_personalization: "denied",
-      });
-      window.gtag("js", new Date());
-      window.gtag("config", measurementId, {
-        send_page_view: true,
-        allow_google_signals: false,
-        allow_ad_personalization_signals: false,
-        page_location: location.origin + pathname,
-        page_referrer: referrerOrigin(),
-      });
-      // The initial config already records this view. Only track route changes manually.
-      lastPage.current = location.origin + pathname;
-      const tag = document.createElement("script");
-      tag.async = true;
-      tag.src = "https://www.googletagmanager.com/gtag/js?id=" + measurementId;
-      tag.referrerPolicy = "origin";
-      document.head.appendChild(tag);
+    function sync() {
+      const next = readChoice();
+      if (next !== "accepted") stopAnalytics();
+      setChoice(next);
+      setOpen(next === "pending");
     }
-
-    const page = location.origin + pathname;
-    if (lastPage.current !== page) {
-      const context = { page_location: page, page_referrer: lastPage.current || referrerOrigin() };
-      window.gtag("config", measurementId, { ...context, send_page_view: false, update: true });
-      window.gtag("event", "page_view", context);
-      lastPage.current = page;
+    function onStorage(event: StorageEvent) {
+      if (event.key === key || event.key === null) sync();
     }
-
-    function trackWhatsApp(event: MouseEvent) {
-      const link = event.target instanceof Element ? event.target.closest("a") : null;
-      if (link?.hostname === "wa.me" && link.protocol === "https:") {
-        window.gtag?.("event", "whatsapp_click", { page_location: page });
-      }
+    function onShow(event: PageTransitionEvent) {
+      if (event.persisted) sync();
     }
+    sync();
+    window.addEventListener("storage", onStorage);
+    window.addEventListener("pageshow", onShow);
+    return () => {
+      window.removeEventListener("storage", onStorage);
+      window.removeEventListener("pageshow", onShow);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (choice !== "accepted" || !pathname) return;
+    measurePage(pathname);
     document.addEventListener("click", trackWhatsApp, true);
     return () => document.removeEventListener("click", trackWhatsApp, true);
-  }, [pathname]);
+  }, [choice, pathname]);
 
-  return null;
+  function choose(next: "accepted" | "declined") {
+    if (next === "declined" || privacySignal()) stopAnalytics();
+    try {
+      localStorage.setItem(key, next);
+    } catch {
+      // In this case the preference lasts until the next full page load.
+    }
+    setChoice(privacySignal() ? "blocked" : next);
+    setOpen(false);
+    trigger.current?.focus({ preventScroll: true });
+  }
+
+  if (choice === "blocked") return <span>Analítica bloqueada por tu navegador</span>;
+
+  return (
+    <>
+      <button
+        type="button"
+        ref={trigger}
+        aria-expanded={open}
+        aria-controls={open ? "cookie-options" : undefined}
+        className="transition hover:text-white"
+        onClick={() => {
+          setOpen(true);
+          requestAnimationFrame(() => panel.current?.focus({ preventScroll: true }));
+        }}
+      >
+        Configurar cookies
+      </button>
+      {open && (
+        <section
+          id="cookie-options"
+          aria-labelledby="cookie-title"
+          tabIndex={-1}
+          ref={panel}
+          onKeyDown={(event) => {
+            if (event.key === "Escape") {
+              setOpen(false);
+              trigger.current?.focus({ preventScroll: true });
+            }
+          }}
+          className="fixed inset-x-3 bottom-20 z-30 max-h-[calc(100dvh-6rem)] overflow-auto rounded-2xl border border-border bg-card p-4 text-left text-foreground shadow-xl md:bottom-5 md:left-5 md:right-auto md:w-96"
+        >
+          <h2 id="cookie-title" className="flex items-center gap-2 font-heading text-base font-semibold">
+            <ShieldCheck aria-hidden className="h-5 w-5 text-emerald-700" />
+            Cookies de análisis
+          </h2>
+          <p className="mt-2 text-sm leading-5 text-slate-600">
+            Si aceptas, usamos Google Analytics para medir visitas, clics en WhatsApp
+            y solicitudes de cotización. Sin publicidad personalizada.{" "}
+            <Link href="/privacidad#cookies" className="font-medium text-emerald-800 underline underline-offset-2">
+              Privacidad
+            </Link>
+          </p>
+          {choice !== "pending" && (
+            <p className="mt-2 text-xs font-medium">
+              {choice === "accepted" ? "Análisis activado" : "Análisis desactivado"}
+            </p>
+          )}
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            <Button type="button" variant="outline" aria-pressed={choice === "declined"} onClick={() => choose("declined")}>
+              Rechazar
+            </Button>
+            <Button type="button" className="text-secondary" aria-pressed={choice === "accepted"} onClick={() => choose("accepted")}>
+              Aceptar
+            </Button>
+          </div>
+        </section>
+      )}
+    </>
+  );
 }

@@ -15,14 +15,34 @@ export default function PrivacidadPage() {
       <PageHero
         eyebrow="Privacidad"
         title="Aviso de Privacidad"
-        description="Última actualización: Febrero 2026"
+        description="Última actualización: Diciembre 2026"
       />
       <Container className="py-16 lg:py-20">
         <article className="cut-corner technical-grid mx-auto max-w-4xl space-y-10 border border-foreground/12 bg-card p-8 text-sm leading-7 text-muted-foreground lg:p-10">
           <section className="space-y-4">
             <p>
-              Enerza, con domicilio en , es responsable del uso y protección de sus
+              Enerza TRC es responsable del uso y protección de sus
               datos personales, y al respecto le informamos lo siguiente:
+            </p>
+          </section>
+
+          <section id="cookies" className="scroll-mt-28 space-y-4">
+            <h2 className="font-heading text-2xl font-semibold tracking-tight text-foreground">
+              Cookies de análisis
+            </h2>
+            <p>
+              Solo si aceptas, Google Analytics 4 usa cookies para medir visitas,
+              clics en WhatsApp y aperturas de cotizaciones. La medición no incluye
+              los datos que escribes en el formulario ni el texto de tus mensajes.
+              Mantenemos desactivada la personalización de anuncios.
+            </p>
+            <p>
+              Puedes rechazar las cookies y seguir usando todos los servicios.
+              Guardamos tu elección en este navegador si permite el almacenamiento
+              local. Puedes cambiarla en «Configurar cookies» al pie de la página.
+              Si retiras el permiso, detenemos la medición y eliminamos las cookies
+              de Analytics de este sitio. Respetamos las señales de privacidad
+              Global Privacy Control y No rastrear.
             </p>
           </section>
 
