@@ -109,16 +109,21 @@ export function ContactForm({
     try {
       const message = buildQuoteWhatsAppMessage(values);
       const whatsappHref = getWhatsAppHref(message);
-      const popup = window.open(whatsappHref, "_blank", "noopener,noreferrer");
-
-      if (!popup) {
-        window.location.assign(whatsappHref);
-      }
+      // With noopener, window.open returns null even when the new tab opened.
+      // Obtain the blank tab first so only a blocked popup uses the fallback.
+      const popup = window.open("about:blank", "_blank");
+      if (popup) popup.opener = null;
 
       window.gtag?.("event", "generate_lead", {
         event_category: "contact",
         event_label: values.service,
       });
+
+      if (popup) {
+        popup.location.replace(whatsappHref);
+      } else {
+        window.location.assign(whatsappHref);
+      }
 
       setSubmitState("success");
       setSubmitMessage(successMessage);
