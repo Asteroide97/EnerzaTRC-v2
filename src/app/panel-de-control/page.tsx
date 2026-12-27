@@ -31,7 +31,7 @@ const panelBenefits = [
 ] as const;
 
 export const metadata = createMetadata({
-  title: "Panel de control solar | Monitorea tu ahorro",
+  title: "Monitoreo de generación solar y ahorro estimado",
   description:
     "Monitorea la produccion de energia, el ahorro estimado y el estado de tu sistema solar con el panel de control de Enerza TRC.",
   path: "/panel-de-control",

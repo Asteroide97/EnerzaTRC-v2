@@ -10,29 +10,6 @@ const relatedProjects = projects.filter((project) =>
   ),
 );
 
-const torreonFaq = [
-  {
-    question: "Atienden solo Torreon?",
-    answer:
-      "No. La cobertura tambien contempla La Laguna en su conjunto, incluyendo Gomez Palacio, Lerdo, Matamoros y otras zonas cercanas.",
-  },
-  {
-    question: "Enerza TRC tambien trabaja en Monterrey y Nuevo Leon?",
-    answer:
-      "Si. Ademas de Torreon y La Laguna, Enerza TRC tambien atiende Monterrey, Nuevo Leon y proyectos regionales en el norte de Mexico.",
-  },
-  {
-    question: "El clima de La Laguna influye en el diseno?",
-    answer:
-      "Si. Las condiciones termicas, el polvo y los patrones de consumo cambian la forma en que debe plantearse un sistema solar y su mantenimiento.",
-  },
-  {
-    question: "Pueden dar mantenimiento a un sistema ya instalado en la region?",
-    answer:
-      "Si. Enerza TRC puede revisar, diagnosticar y proponer mantenimiento preventivo o correctivo para sistemas existentes.",
-  },
-];
-
 export const metadata = createMetadata({
   title: content.metaTitle,
   description: content.metaDescription,
@@ -47,7 +24,7 @@ export default function PanelesSolaresTorreonPage() {
       description={content.metaDescription}
       intro={content.intro}
       localFocus={content.localFocus}
-      faq={torreonFaq}
+      faq={content.faq}
       projects={relatedProjects}
     />
   );

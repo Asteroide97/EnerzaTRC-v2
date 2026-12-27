@@ -6,9 +6,9 @@ import { PageHero } from "@/components/pages/page-hero";
 import { getWhatsAppHref } from "@/lib/contact";
 
 export const metadata = createMetadata({
-  title: "Cotizar paneles solares",
+  title: "Cotización de paneles solares en Torreón y Monterrey",
   description:
-    "Solicita una cotizacion para instalacion, mantenimiento o tramite CFE de paneles solares. Atencion en Torreon, La Laguna, Monterrey y el norte de Mexico.",
+    "Solicita una cotización de paneles solares en Torreón, La Laguna o Monterrey. Comparte tu consumo de CFE y recibe orientación por WhatsApp de Enerza TRC.",
   path: "/cotizar",
   keywords: [
     "cotizar paneles solares",
@@ -25,7 +25,7 @@ export default function CotizarPage() {
       <PageHero
         eyebrow="Cotizar"
         title="Cotiza tu proyecto solar"
-        description="Comparte tu ciudad, tipo de inmueble y recibo CFE aproximado. Con esa informacion podemos preparar una orientacion inicial para instalacion, mantenimiento o tramite CFE."
+        description="Indica tu ciudad, el tipo de inmueble y el servicio que necesitas. Ten a mano el consumo en kWh y el periodo que aparecen en tu recibo de CFE."
         actions={
           <CTAButton href={getWhatsAppHref()} external variant="outline">
             Abrir WhatsApp

@@ -29,7 +29,7 @@ const regionalNotes = [
   {
     title: "Monterrey y Nuevo Leon",
     description:
-      "Atencion activa para hogares, negocios e industria, sin afirmar oficina fisica donde no esta confirmada.",
+      "Atendemos hogares, negocios e industria. Comparte tu municipio para confirmar la cobertura.",
   },
   {
     title: "Norte de Mexico",

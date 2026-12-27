@@ -8,9 +8,9 @@ import { projects } from "@/data/projects";
 import { getWhatsAppHref } from "@/lib/contact";
 
 export const metadata = createMetadata({
-  title: "Proyectos solares",
+  title: "Instalaciones solares en Coahuila y Nuevo León",
   description:
-    "Conoce las instalaciones solares de Enerza en Monterrey, Real del Nogalar, Ampliación Senderos y la colonia Ampliación Los Ángeles de Torreón.",
+    "Conoce cinco instalaciones solares de Enerza TRC en Monterrey, Real del Nogalar, Ampliación Senderos, Ampliación Los Ángeles y Montebello.",
   path: "/proyectos",
   keywords: [
     "proyectos solares Monterrey",

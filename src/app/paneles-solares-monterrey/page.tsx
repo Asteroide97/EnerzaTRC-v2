@@ -16,29 +16,6 @@ const regionalSupportProjects = [
   ),
 ].slice(0, 3);
 
-const monterreyFaq = [
-  {
-    question: "Enerza TRC tiene proyectos en Monterrey?",
-    answer:
-      "Si. Enerza TRC ya cuenta con un proyecto reciente en Monterrey como referencia de atencion activa en Nuevo Leon.",
-  },
-  {
-    question: "Atienden la zona metropolitana?",
-    answer:
-      "Si. La cobertura incluye Monterrey y municipios de la zona metropolitana, segun alcance tecnico y operativo del proyecto.",
-  },
-  {
-    question: "Tienen oficina fisica en Monterrey?",
-    answer:
-      "Enerza TRC atiende proyectos en Monterrey y Nuevo Leon, pero no afirma oficina fisica si ese dato no esta confirmado.",
-  },
-  {
-    question: "Pueden cotizar proyectos comerciales e industriales en Nuevo Leon?",
-    answer:
-      "Si. Enerza TRC atiende hogares, negocios e industria con enfoque tecnico y propuesta ajustada al consumo real.",
-  },
-];
-
 export const metadata = createMetadata({
   title: content.metaTitle,
   description: content.metaDescription,
@@ -53,7 +30,7 @@ export default function PanelesSolaresMonterreyPage() {
       description={content.metaDescription}
       intro={content.intro}
       localFocus={content.localFocus}
-      faq={monterreyFaq}
+      faq={content.faq}
       projects={regionalSupportProjects}
       featuredProject={monterreyFeaturedProject}
     />

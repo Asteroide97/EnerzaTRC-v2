@@ -11,7 +11,7 @@ export type Project = {
   title: string;
   heading?: string;
   introduction?: string;
-  seo?: { title: string; description: string; canonical: string };
+  seo?: { title: string; description: string; canonical?: string };
   location: string;
   state: string;
   city: string;

@@ -33,9 +33,9 @@ export const servicePages: Record<string, ServicePageContent> = {
     heroTitle: "Sistemas solares diseñados para el consumo real de tu hogar",
     heroDescription:
       "Evaluamos tu recibo CFE, hábitos de uso y condiciones del sitio para plantear una instalación residencial segura y clara.",
-    metaTitle: "Paneles solares residenciales",
+    metaTitle: "Paneles solares para casa | Instalación residencial",
     metaDescription:
-      "Diseño e instalación de paneles solares residenciales con revisión de consumo, propuesta técnica y acompañamiento postinstalación.",
+      "Cotiza paneles solares para casa en Torreón, La Laguna o Monterrey. Revisamos tu recibo de CFE y el espacio del techo para calcular cuántos paneles necesitas.",
     keywords: [
       "paneles solares residenciales",
       "paneles solares para casa",
@@ -61,7 +61,15 @@ export const servicePages: Record<string, ServicePageContent> = {
       "Propuesta técnica y económica",
       "Instalación y revisión final",
     ],
-    faq: homeFaqs.slice(4),
+    faq: [
+      homeFaqs[4],
+      homeFaqs[5],
+      {
+        question: "¿Cuántos paneles solares necesita mi casa?",
+        answer:
+          "Depende de los kWh que consumes, la generación estimada por panel y el área del techo que recibe sol. Para calcularlo, revisamos tu historial de consumo de CFE y las sombras del inmueble.",
+      },
+    ],
   },
   comerciales: {
     path: "/paneles-solares-comerciales",
@@ -70,7 +78,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     heroTitle: "¿Cómo se calcula el ahorro de un negocio?",
     heroDescription:
       "Enerza TRC diseña e instala sistemas solares para locales, oficinas y bodegas en Torreón, La Laguna y Monterrey. Planeamos los trabajos según tus horarios de operación.",
-    metaTitle: "Paneles solares para comercios y negocios",
+    metaTitle: "Paneles solares para negocios y oficinas",
     metaDescription:
       "Cotiza paneles solares para comercios en Torreón, La Laguna y Monterrey. Revisamos tu recibo de CFE y tus horarios para diseñar el sistema de tu negocio.",
     keywords: [
@@ -120,7 +128,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     heroTitle: "¿Cuántos paneles necesita una nave industrial?",
     heroDescription:
       "Enerza TRC diseña e instala sistemas fotovoltaicos para naves y plantas en Torreón, La Laguna y Monterrey. Evaluamos los turnos de producción, el consumo eléctrico y la cubierta disponible.",
-    metaTitle: "Paneles solares industriales para naves y plantas",
+    metaTitle: "Paneles solares para naves industriales y plantas",
     metaDescription:
       "Cotiza paneles solares industriales en Torreón, La Laguna y Monterrey. Evaluamos el consumo de tu planta, los turnos y el espacio disponible en la nave.",
     keywords: [
@@ -176,14 +184,14 @@ export const servicePages: Record<string, ServicePageContent> = {
       "Atención para limpieza, revisión eléctrica, diagnóstico de fallas, inversores, tableros y recuperación de desempeño.",
     metaTitle: "Mantenimiento de paneles solares",
     metaDescription:
-      "Mantenimiento de sistemas solares en Torreón, La Laguna, Monterrey y Nuevo León: limpieza, revisión, diagnóstico, inversores y tableros.",
+      "Solicita mantenimiento de paneles solares en Torreón, La Laguna o Monterrey. Revisamos la generación, los inversores y los tableros para detectar fallas.",
     keywords: [
       "mantenimiento de paneles solares",
       "mantenimiento de sistemas solares",
       "diagnostico paneles solares",
     ],
     intro:
-      "Un sistema solar también necesita revisión periódica. Enerza TRC puede intervenir instalaciones existentes para detectar riesgos, corregir desviaciones y mantener desempeño.",
+      "Si tus paneles generan menos energía, compara periodos similares en el monitor y revisa si hay alertas del inversor. Enerza TRC puede diagnosticar la causa y proponer mantenimiento preventivo o correctivo.",
     highlights: [
       "Limpieza controlada",
       "Diagnóstico de componentes críticos",
@@ -223,16 +231,16 @@ export const servicePages: Record<string, ServicePageContent> = {
     heroTitle: "Acompañamiento técnico y documental para trámite CFE",
     heroDescription:
       "Enerza TRC ayuda a ordenar la documentación del proyecto y avanzar en la ruta de interconexión con una visión práctica.",
-    metaTitle: "Trámite CFE para paneles solares",
+    metaTitle: "Interconexión de paneles solares con CFE",
     metaDescription:
-      "Apoyo en interconexión CFE y documentación para sistemas solares residenciales, comerciales e industriales.",
+      "Solicita apoyo para el trámite de interconexión de paneles solares con CFE. Revisamos el proyecto y la documentación de tu casa, negocio o planta industrial.",
     keywords: [
       "tramite cfe paneles solares",
       "interconexion cfe paneles solares",
       "cfe paneles solares",
     ],
     intro:
-      "El trámite no debe dejarse al final sin preparación. Integrarlo desde la propuesta técnica ayuda a reducir fricciones y a entender mejor el proceso.",
+      "Enerza TRC revisa los datos de la instalación y te ayuda a preparar la documentación para la interconexión. CFE evalúa la solicitud y determina si procede.",
     highlights: [
       "Orden documental del proyecto",
       "Acompañamiento sobre interconexión",
@@ -272,12 +280,12 @@ export const servicePages: Record<string, ServicePageContent> = {
     heroTitle: "Bombeo solar para ranchos, pozos y operación agrícola",
     heroDescription:
       "Soluciones para llevar energía útil a operación rural con revisión de demanda, sitio y condiciones de trabajo.",
-    metaTitle: "Bombeo solar",
+    metaTitle: "Bombeo solar para riego, pozos y ranchos",
     metaDescription:
       "Bombeo solar para ranchos, agricultura, pozos y zonas rurales en Coahuila, Durango, Monterrey y otras zonas del norte de México.",
     keywords: ["bombeo solar", "paneles solares para pozo", "bombeo solar agricola"],
     intro:
-      "El bombeo solar requiere entender el punto de extracción, la demanda y el contexto del sitio. No es solo una variante de un sistema residencial.",
+      "Para dimensionar el bombeo solar para riego, revisamos cuánta agua necesitas al día, la altura desde el punto de extracción hasta la descarga y las horas disponibles para bombear.",
     highlights: [
       "Evaluación del uso esperado",
       "Dimensionamiento del arreglo y bombeo",
@@ -320,7 +328,7 @@ export const cityPages = {
   torreon: {
     path: "/paneles-solares-torreon",
     title: "Paneles solares en Torreón y La Laguna",
-    metaTitle: "Paneles solares en Torreón | Instalación y mantenimiento",
+    metaTitle: "Paneles solares en Torreón y La Laguna",
     metaDescription:
       "Instalación, mantenimiento y trámite CFE para paneles solares en Torreón y La Laguna. Sistemas residenciales, comerciales e industriales.",
     keywords: [
@@ -332,7 +340,7 @@ export const cityPages = {
       "paneles solares Gómez Palacio",
     ],
     intro:
-      "Torreón y La Laguna combinan clima exigente, consumo por climatización y sitios con necesidades distintas entre vivienda, comercio e industria. La propuesta solar debe responder a esas condiciones.",
+      "En Torreón y La Laguna, el uso de aire acondicionado puede elevar el consumo en verano. Revisamos el historial de tu recibo de CFE y el espacio del techo para dimensionar la instalación.",
     localFocus: [
       "Atención en Torreón, Gómez Palacio, Lerdo, Matamoros y San Pedro",
       "Proyectos para hogares, negocios e industria en la región lagunera",
@@ -348,7 +356,7 @@ export const cityPages = {
       {
         question: "¿Enerza TRC también trabaja en Monterrey y Nuevo León?",
         answer:
-          "Sí. Aunque esta página se enfoca en Torreón y La Laguna, la empresa también atiende Monterrey, Nuevo León y proyectos regionales en el norte de México.",
+          "Sí. También instalamos paneles solares en Monterrey y su zona metropolitana. Comparte tu municipio para confirmar la cobertura.",
       },
       {
         question: "¿El clima de La Laguna influye en el diseño?",
@@ -356,18 +364,18 @@ export const cityPages = {
           "Sí. Las condiciones térmicas, el polvo y los patrones de consumo cambian la forma en que debe plantearse un sistema solar y su mantenimiento.",
       },
       {
-        question: "¿Pueden dar mantenimiento a un sistema ya instalado en la región?",
+        question: "¿Pueden revisar paneles ya instalados en La Laguna?",
         answer:
-          "Sí. Enerza TRC puede revisar, diagnosticar y proponer mantenimiento preventivo o correctivo para sistemas existentes.",
+          "Sí. Revisamos sistemas instalados por Enerza TRC o por otros proveedores. Según el diagnóstico, proponemos mantenimiento preventivo o correctivo.",
       },
     ],
   },
   monterrey: {
     path: "/paneles-solares-monterrey",
     title: "Paneles solares en Monterrey y Nuevo León",
-    metaTitle: "Paneles solares en Monterrey | Instalación solar",
+    metaTitle: "Paneles solares en Monterrey y Nuevo León",
     metaDescription:
-      "Diseño, instalación y mantenimiento de sistemas solares en Monterrey y Nuevo León. Proyecto reciente en Monterrey y cobertura activa para hogares, negocios e industria.",
+      "Cotiza paneles solares en Monterrey y su zona metropolitana. Diseñamos, instalamos y damos mantenimiento a sistemas para casas, negocios y naves industriales.",
     keywords: [
       "paneles solares Monterrey",
       "paneles solares en Monterrey",
@@ -375,33 +383,33 @@ export const cityPages = {
       "paneles solares Nuevo León",
     ],
     intro:
-      "Monterrey y su zona metropolitana requieren propuestas técnicas claras, ejecución ordenada y capacidad para atender proyectos de distinta escala. Enerza TRC ya cuenta con un proyecto reciente en Monterrey, por lo que la cobertura en Nuevo León se comunica como activa junto con sus zonas principales en Torreón y La Laguna.",
+      "Para cotizar paneles solares en Monterrey, comparte tu municipio, el tipo de inmueble y tu recibo de CFE. Si es un negocio o una planta, indica también los horarios de operación para estimar qué parte del consumo coincide con la generación solar.",
     localFocus: [
       "Atención en Monterrey, Guadalupe, Apodaca, San Nicolás y San Pedro Garza García",
-      "Cobertura activa en Nuevo León sin afirmar oficina física donde no esté confirmada",
-      "Proyecto reciente en Monterrey como referencia comercial destacada",
-      "Servicios para residencias, comercios e industria dentro de una operación regional",
+      "Evaluación del consumo y del espacio disponible para instalar paneles",
+      "Instalación fotovoltaica documentada en Monterrey",
+      "Mantenimiento de sistemas residenciales, comerciales e industriales",
     ],
     faq: [
       {
         question: "¿Enerza TRC tiene proyectos en Monterrey?",
         answer:
-          "Sí. El sitio destaca un proyecto reciente en Monterrey como prueba de cobertura activa en Nuevo León.",
+          "Sí. En la sección de proyectos puedes consultar una instalación fotovoltaica de Enerza TRC en Monterrey, Nuevo León.",
       },
       {
         question: "¿Atienden la zona metropolitana?",
         answer:
-          "Sí. La cobertura comunicada incluye Monterrey y municipios de la zona metropolitana, según alcance técnico y operativo del proyecto.",
+          "Sí. Atendemos Monterrey, Guadalupe, Apodaca, San Nicolás y San Pedro Garza García. Confirma la disponibilidad para tu ubicación al solicitar la cotización.",
       },
       {
-        question: "¿Tienen oficina física en Monterrey?",
+        question: "¿Cómo cotizo paneles solares para mi negocio en Monterrey?",
         answer:
-          "Esta página comunica atención y proyectos en Monterrey y Nuevo León, pero no afirma oficina física si ese dato no está confirmado.",
+          "Comparte tu recibo de CFE, el municipio y los horarios del negocio. Si tienes refrigeradores u otros equipos que funcionan de noche, indícalo para evaluar el consumo fuera de las horas de sol.",
       },
       {
-        question: "¿Pueden cotizar proyectos comerciales e industriales en Nuevo León?",
+        question: "¿Qué datos necesitan para evaluar una nave industrial en Nuevo León?",
         answer:
-          "Sí. Enerza TRC atiende hogares, negocios e industria con enfoque técnico y propuesta ajustada al consumo real.",
+          "El historial de consumo, los turnos de producción y la superficie disponible en la cubierta ayudan a estimar el tamaño del sistema. Indica también si planeas ampliar la planta.",
       },
     ],
   },

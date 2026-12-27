@@ -1,0 +1,51 @@
+# Enerza TRC
+
+> Enerza TRC diseña e instala sistemas fotovoltaicos para hogares, negocios e industria en Torreón, La Laguna y Monterrey. También ofrece mantenimiento, monitoreo y acompañamiento para la interconexión con CFE.
+
+## ¿Cómo puedo solicitar una cotización?
+
+Para solicitar una evaluación a [Enerza TRC](https://www.enerzatrc.com.mx/), indica la ciudad, el tipo de inmueble y el servicio que necesitas. Ten a la mano tu recibo de CFE para que el equipo pueda revisar el consumo. El diseño depende también de las condiciones del sitio.
+
+- [Cotización](https://www.enerzatrc.com.mx/cotizar)
+- Teléfono de Enerza TRC en México — +52 871 143 0137
+
+## ¿Qué zonas atiende Enerza TRC?
+
+### [Torreón y La Laguna](https://www.enerzatrc.com.mx/paneles-solares-torreon)
+
+Enerza TRC atiende Torreón, Gómez Palacio, Lerdo, Matamoros y San Pedro. El calor, la acumulación de polvo y el consumo por climatización son factores que se consideran al planear el sistema y su mantenimiento en La Laguna.
+
+### [Monterrey y Nuevo León](https://www.enerzatrc.com.mx/paneles-solares-monterrey)
+
+Enerza TRC atiende proyectos en Monterrey, Guadalupe, Apodaca, San Nicolás y San Pedro Garza García. La disponibilidad depende del alcance técnico y operativo de cada proyecto. La cobertura describe zonas de servicio. El sitio no confirma una oficina física en Monterrey.
+
+## ¿Qué tipo de sistema puedo cotizar?
+
+- [Instalación residencial](https://www.enerzatrc.com.mx/paneles-solares-residenciales). Para una vivienda se revisan el consumo del hogar y las condiciones del inmueble.
+- [Instalación comercial](https://www.enerzatrc.com.mx/paneles-solares-comerciales). Para negocios se evalúa el consumo del establecimiento antes de definir la propuesta.
+- [Instalación industrial](https://www.enerzatrc.com.mx/paneles-solares-industriales). Para instalaciones industriales se revisan las necesidades energéticas y las condiciones del proyecto.
+- [Bombeo solar](https://www.enerzatrc.com.mx/bombeo-solar). Consulta la página especializada para conocer el alcance de esta aplicación.
+
+## ¿Qué apoyo ofrece Enerza para la interconexión?
+
+Enerza TRC acompaña la preparación técnica y documental del trámite ante CFE. Para revisar el alcance que corresponde a tu instalación, consulta [Interconexión con CFE](https://www.enerzatrc.com.mx/tramites-cfe-paneles-solares).
+
+## ¿Puedo solicitar mantenimiento si ya tengo paneles?
+
+Sí. Enerza TRC ofrece revisión y diagnóstico de sistemas existentes. A partir de la evaluación puede proponer mantenimiento preventivo o correctivo. Consulta [Diagnóstico y mantenimiento](https://www.enerzatrc.com.mx/mantenimiento-paneles-solares).
+
+## ¿Qué puedo consultar después de la instalación?
+
+El [Monitoreo](https://www.enerzatrc.com.mx/panel-de-control) permite revisar la generación, el estado del sistema y el ahorro estimado. Para conocer el ahorro efectivo hay que contrastar el consumo y la facturación del periodo.
+
+## ¿Qué proyectos ha realizado Enerza TRC?
+
+La [portada de Enerza TRC](https://www.enerzatrc.com.mx/) presenta cinco instalaciones. El catálogo de [Proyectos de Enerza](https://www.enerzatrc.com.mx/proyectos) reúne las fichas individuales.
+
+- [Montebello](https://www.enerzatrc.com.mx/proyectos/instalacion-solar-montebello). Se instalaron 22 paneles de 620 W. La potencia nominal es de 22 × 620 W = 13 640 W, equivalentes a 13.64 kWp en corriente directa.
+- [Proyecto en Monterrey](https://www.enerzatrc.com.mx/proyectos/proyecto-solar-monterrey-nuevo-leon). Instalación fotovoltaica en Monterrey, Nuevo León.
+- [Real del Nogalar](https://www.enerzatrc.com.mx/proyectos/real-del-nogalar-paneles-solares). Proyecto residencial de 18 paneles en Coahuila.
+- [Ampliación Senderos](https://www.enerzatrc.com.mx/proyectos/ampliacion-senderos-paneles-solares). Proyecto residencial de 6 paneles en Coahuila.
+- [Ampliación Los Ángeles](https://www.enerzatrc.com.mx/proyectos/instalacion-solar-ampliacion-los-angeles-torreon). Instalación fotovoltaica en Torreón, Coahuila.
+
+La potencia nominal de los paneles se expresa en kWp. La energía generada durante un periodo se mide en kWh. La cantidad de paneles de estos proyectos por sí sola no permite estimar el ahorro de otro inmueble.

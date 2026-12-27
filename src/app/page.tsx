@@ -11,7 +11,7 @@ import { getWhatsAppHref } from "@/lib/contact";
 export const metadata = createMetadata({
   title: "Paneles solares en Torreón y Monterrey",
   description:
-    "Cotiza paneles solares para tu casa, negocio o industria en Torreón, La Laguna y Monterrey. Enerza TRC ofrece instalación, mantenimiento y trámite ante CFE.",
+    "Enerza TRC instala paneles solares en Torreón, La Laguna y Monterrey. Cotiza instalación, mantenimiento o trámite ante CFE para tu casa, negocio o industria.",
   path: "/",
   keywords: [
     "paneles solares Torreón",

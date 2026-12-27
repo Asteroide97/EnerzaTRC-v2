@@ -31,6 +31,10 @@ export const projects: Project[] = [
   {
     id: "monterrey-proyecto-reciente",
     slug: "proyecto-solar-monterrey-nuevo-leon",
+    seo: {
+      title: "Proyecto fotovoltaico en Monterrey, Nuevo León | Enerza TRC",
+      description: "Conoce una instalación de paneles solares de Enerza TRC en Monterrey, Nuevo León. Consulta el proyecto y solicita una evaluación para tu inmueble.",
+    },
     title: "Nuevo proyecto en Monterrey, Nuevo León",
     location: "Monterrey, Nuevo León",
     state: "Nuevo Leon",
@@ -56,6 +60,10 @@ export const projects: Project[] = [
   {
     id: "real-del-nogalar",
     slug: "real-del-nogalar-paneles-solares",
+    seo: {
+      title: "18 paneles solares en Real del Nogalar | Enerza TRC",
+      description: "Conoce la instalación residencial de 18 paneles solares en Real del Nogalar, Coahuila. Consulta el proyecto de Enerza TRC y cotiza un sistema para tu casa.",
+    },
     title: "Real del Nogalar",
     location: "Real del Nogalar, Coahuila",
     state: "Coahuila",
@@ -81,6 +89,10 @@ export const projects: Project[] = [
   {
     id: "ampliacion-senderos",
     slug: "ampliacion-senderos-paneles-solares",
+    seo: {
+      title: "6 paneles solares en Ampliación Senderos | Enerza TRC",
+      description: "Explora el proyecto residencial de Enerza TRC en Ampliación Senderos, Coahuila. Esta instalación cuenta con 6 paneles solares para una vivienda.",
+    },
     title: "Ampliación Senderos",
     location: "Ampliación Senderos, Coahuila",
     state: "Coahuila",
@@ -106,6 +118,10 @@ export const projects: Project[] = [
   {
     id: "ampliacion-los-angeles",
     slug: "instalacion-solar-ampliacion-los-angeles-torreon",
+    seo: {
+      title: "Instalación solar en Ampliación Los Ángeles, Torreón | Enerza TRC",
+      description: "Consulta las fotos del montaje de paneles solares en Ampliación Los Ángeles, Torreón, desde los soportes sobre la cubierta metálica hasta el inversor.",
+    },
     title: "Instalación solar en Ampliación Los Ángeles",
     location: "Ampliación Los Ángeles, Torreón, Coahuila",
     city: "Torreón",
@@ -123,7 +139,7 @@ export const projects: Project[] = [
     heading: montebelloHeading,
     introduction: montebelloDescription,
     seo: {
-      title: `${montebelloHeading} | Enerza`,
+      title: `Instalación solar de ${montebelloCapacityKwp} kWp en Montebello | Enerza TRC`,
       description: montebelloDescription,
       canonical: "https://www.enerzatrc.com.mx/proyectos/instalacion-solar-montebello",
     },
